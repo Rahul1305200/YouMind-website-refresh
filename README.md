@@ -6,6 +6,7 @@ The pages of the refresh, in the site's own design: its widgets, colors, photos 
 | --- | --- | --- | --- |
 | 212 | Start a hotel pilot | `hotel-pilot/index.html` | `/hotel-pilot/` |
 | 210 (and 196) | Offerings | `offerings/index.html` | `/offerings/` |
+| 209 (replaces 201) | Home | `home/index.html` | `/` |
 | 213 (replaces 198) | Contact | `contact-us/index.html` | `/contact-us/` |
 
 ## Start a hotel pilot: to apply on WordPress
@@ -70,3 +71,16 @@ The pages of the refresh, in the site's own design: its widgets, colors, photos 
 **Please answer in task 213:** which address receives the form today?
 
 **What differs from Keith's files:** the look, with a photo in the panel and an icon on each choice and step. The words, their order and the fields are his.
+
+## Home: to apply on WordPress
+
+1. This replaces what is on the home page today. **Keep the old page as a draft:** "The missing layer", the comparison table, "Research Context" and four questions leave Home now and go to How it works, The Science and Faqs in phase 2.
+2. Take everything inside `<main class="csx-page">`, keep that class around it, and load `assets/youmind-pages.css` and then `assets/home.css`. The hero is the Split Hero widget, the questions are the FAQ widget and the last band is the CTA Band widget. Paste the other sections as HTML.
+3. Upload the pictures and icons from `assets/images/` and change the paths.
+4. Take the title, the description, the canonical address and the three schema blocks from the `<head>`, as they are.
+5. One H1 only. The old hero has its H1 text in the code twice: take the old hero away completely.
+6. "See universities and research" and "Start a clinic pilot" go to `/contact-us/` until their own pages are live (phase 2).
+7. Check on a 1366 x 768 laptop: the small line, the headline, the text and both buttons show without scrolling.
+8. Then close tasks 209 and 201.
+
+**What differs from Keith's files:** the look, with photos and icons. His labels in capitals are shown in normal case, the first question is open like the site's own FAQ, and whole cards are links. The words, their order, the figures and the addresses are his.
