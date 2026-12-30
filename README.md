@@ -6,6 +6,7 @@ The pages of the refresh, in the site's own design: its widgets, colors, photos 
 | --- | --- | --- | --- |
 | 212 | Start a hotel pilot | `hotel-pilot/index.html` | `/hotel-pilot/` |
 | 210 (and 196) | Offerings | `offerings/index.html` | `/offerings/` |
+| 213 (replaces 198) | Contact | `contact-us/index.html` | `/contact-us/` |
 
 ## Start a hotel pilot: to apply on WordPress
 
@@ -36,3 +37,36 @@ The pages of the refresh, in the site's own design: its widgets, colors, photos 
 6. When it is live, check that "u003c" is nowhere on the page, then close tasks 210 and 196.
 
 **What differs from Keith's files:** the look, with a photo and an icon on each card. The whole card is the link, not only its last line. The words, their order and the addresses are his.
+
+## Contact: to apply on WordPress
+
+1. This replaces what is on `/contact-us/` today. Keep the address.
+2. The panel and the form are the site's own Contact Form widget. Take everything inside `<main class="csx-page">`, keep that class around it, and load `assets/youmind-pages.css` and then `assets/contact-us.css`. The widget's own styles are already on the site.
+3. **Do not copy `assets/contact-us-preview.js`.** In this preview the form sends nothing: that file only shows the thank-you text.
+4. Change Contact Form 7 form 149 (keep a copy of the old one). The template below makes the same markup as the page, so the styles fit:
+
+```
+<fieldset class="cu-about"><legend>I am asking about</legend>
+[radio about use_label_element "Clinic" "Hotel or spa" "Team or organization" "Sport" "Defense or first responders" "University or research"]
+</fieldset>
+<div class="ym-lf-row ym-lf-row--2">
+<label>First name [text* first-name autocomplete:given-name]</label>
+<label>Last name [text* last-name autocomplete:family-name]</label>
+<label>Work email [email* work-email autocomplete:email]</label>
+<label>Organization [text* organization autocomplete:organization]</label>
+</div>
+<label>What would you like a pilot to show? (optional) [textarea pilot x3]</label>
+<div class="cu-check">[turnstile]</div>
+```
+
+   After it, paste the blocks `cu-send` and `cu-sent` from the page as they are. If Contact Form 7 adds `<p>` or `<br>` tags, turn that off for this form.
+5. Nothing is chosen at the start in "I am asking about". Check that the form does not send without a choice.
+6. The thank-you text shows by itself: Contact Form 7 puts the class `sent` on the form after a real send. Take away any redirect to `/thank-you/`.
+7. The mail: section 3 of the forms sheet P1-65 has the receiving address, the sender name and the reply address. The subject is `[about]: [first-name] [last-name], [organization]`. No automatic email goes to the visitor.
+8. "Start a clinic pilot" goes to `/contact-us/` until `/clinic-pilot/` is live (phase 2). "Start a hotel pilot" needs task 212 live.
+9. Take the title, the description, the canonical address and the two schema blocks from the `<head>`, as they are.
+10. Test: send one message as "Clinic" and one as "Hotel or spa", and open `/contact-us/#next`. It opens on "How a pilot works". Then close tasks 213 and 198.
+
+**Please answer in task 213:** which address receives the form today?
+
+**What differs from Keith's files:** the look, with a photo in the panel and an icon on each choice and step. The words, their order and the fields are his.

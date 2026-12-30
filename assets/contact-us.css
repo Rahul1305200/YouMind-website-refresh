@@ -1,0 +1,116 @@
+/* Contact: only what this page adds to the Contact Form widget and youmind-pages.css */
+body .cu-contact.cu-contact .cf-section{padding-bottom:40px!important}
+.cu-contact.cu-contact .cf-container{padding-top:48px}
+.cu-contact.cu-contact .cf-box{grid-template-columns:minmax(0,560fr) minmax(0,700fr);gap:20px;border-radius:0;background:none;box-shadow:none;overflow:visible}
+.cu-contact.cu-contact .cf-copy{gap:32px;padding:44px;border-radius:30px;background:linear-gradient(180deg,#147f78 0%,var(--ymct-c-brand-deep) 100%)}
+.cu-contact.cu-contact .cf-panel{padding:44px;border:0;border-radius:30px;background:#fff;box-shadow:inset 0 0 0 1px var(--ymct-c-grey-100),0 20px 50px rgba(2,16,25,.06)}
+
+/* Left panel */
+.cu-contact .cf-intro .csx-tag.csx-tag{margin:0 0 12px;font:500 16px/1.5 var(--ymct-font);color:#c4fbf5}
+.cu-contact.cu-contact .cf-intro h1{font:500 48px/1.1 var(--ymct-font);letter-spacing:-.02em;color:#fff}
+.cu-contact.cu-contact .cf-intro>h1+p{margin-top:18px;font-size:18px;line-height:1.6;color:rgba(236,247,249,.9)}
+.cu-contact.cu-contact .cf-benefits{gap:12px}
+.cu-contact.cu-contact .cf-benefits li{align-items:center;gap:14px}
+.cu-contact .cf-benefits .csx-ic{width:44px;height:44px;box-shadow:none}
+.cu-contact .cf-benefits .csx-ic img{width:22px!important;height:22px!important}
+.cu-contact.cu-contact .cf-benefits p{font-size:17px;line-height:1.5;color:#fff}
+.cu-contact .cu-photo{flex:1 1 180px;width:100%;min-height:180px;height:0;object-fit:cover;object-position:50% 22%;border-radius:22px}
+.cu-contact .cu-own{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 18px;font:400 16px/1.5 var(--ymct-font);color:rgba(236,247,249,.9)}
+.cu-contact .cu-own a{display:inline-flex;align-items:center;gap:12px;min-height:44px;font-weight:500;font-size:17px;color:#fff}
+.cu-own .csx-go{background:#fff}
+
+/* The form */
+.cu-contact.cu-contact .wpcf7-form{gap:22px}
+.cu-contact .cu-about{min-width:0;margin:0;padding:0;border:0}
+.cu-contact .cu-about legend{margin:0 0 12px;padding:0;font:500 20px/1.4 var(--ymct-font);color:var(--ymct-c-ink-black)}
+.cu-contact .wpcf7-radio{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.cu-contact .wpcf7-list-item{margin:0}
+.cu-contact.cu-contact .wpcf7-list-item label{position:relative;display:flex;flex-direction:row;align-items:center;gap:12px;height:100%;min-height:60px;padding:8px 14px 8px 8px;border-radius:16px;background:var(--ymct-c-mist);font:400 16px/1.35 var(--ymct-font);color:var(--ymct-c-ink);cursor:pointer;transition:background-color .2s,box-shadow .2s}
+.cu-contact .wpcf7-list-item label::before{content:"";flex:none;width:44px;height:44px;border-radius:12px;background:#fff var(--ic) center/24px 24px no-repeat}
+.cu-contact .wpcf7-list-item:nth-child(1){--ic:url(images/icon-66ba8cc9541615d7.svg)}
+.cu-contact .wpcf7-list-item:nth-child(2){--ic:url(images/moon.svg)}
+.cu-contact .wpcf7-list-item:nth-child(3){--ic:url(images/step-3-checks.svg)}
+.cu-contact .wpcf7-list-item:nth-child(4){--ic:url(images/runner.svg)}
+.cu-contact .wpcf7-list-item:nth-child(5){--ic:url(images/shield-check.svg)}
+.cu-contact .wpcf7-list-item:nth-child(6){--ic:url(images/document.svg)}
+.cu-contact .wpcf7-list-item input{position:absolute;left:30px;bottom:6px;width:1px;height:1px;margin:0;opacity:0;scroll-margin:220px 0}
+.cu-contact .wpcf7-list-item label:hover{background:var(--ymct-c-teal-wash)}
+.cu-contact .wpcf7-list-item label:has(:checked){background:linear-gradient(90deg,#d9fbf8 0%,#f2fdfc 100%);box-shadow:inset 0 0 0 2px var(--ymct-c-brand);font-weight:500}
+.cu-contact .wpcf7-list-item label:has(:focus-visible){outline:2px solid var(--ymct-c-brand);outline-offset:3px}
+.cu-contact.cu-contact .ym-lf-row{gap:18px 16px}
+.cu-contact.cu-contact .wpcf7-form :is(.ym-lf-row>label,.wpcf7-form>label,label:has(textarea)){gap:8px;font:500 16px/1.5 var(--ymct-font);color:var(--ymct-c-ink)}
+.cu-contact.cu-contact .wpcf7 :is(input[type=text],input[type=email],textarea){height:52px;padding:13px 16px;border-radius:14px;background:#fff;box-shadow:inset 0 0 0 1px #8596a0;font:400 16px/1.6 var(--ymct-font);color:var(--ymct-c-ink)!important;-webkit-text-fill-color:var(--ymct-c-ink)!important;caret-color:var(--ymct-c-ink)}
+.cu-contact.cu-contact .wpcf7 textarea.wpcf7-textarea.wpcf7-textarea{display:block;height:112px;min-height:80px}
+.cu-contact.cu-contact .wpcf7 :is(input[type=text],input[type=email],textarea):focus{background:#fff;outline:2px solid var(--ymct-c-brand);outline-offset:1px}
+.cu-contact.cu-contact .wpcf7 :is(input[type=text],input[type=email]):-webkit-autofill{box-shadow:inset 0 0 0 1px #8596a0,0 0 0 1000px #fff inset!important}
+.cu-contact.cu-contact .wpcf7 :is(input[type=text],input[type=email]):is(:user-invalid,.wpcf7-not-valid){box-shadow:inset 0 0 0 2px #b3261e}
+.cu-contact .cu-about:has(input:user-invalid,.wpcf7-not-valid) .wpcf7-list-item label{box-shadow:inset 0 0 0 1px #b3261e}
+.cu-contact.cu-contact .wpcf7-not-valid-tip{margin-top:6px;font:400 15px/1.5 var(--ymct-font);color:#b3261e}
+.cu-check:empty{display:none}
+.cu-send{display:flex;align-items:center;gap:22px}
+body .cu-contact.cu-contact .wpcf7 .wpcf7-submit.csx-cta{display:inline-flex!important;flex:none;width:auto!important;min-width:150px;min-height:54px;padding:8px 8px 8px 24px;background:linear-gradient(180deg,var(--ymct-c-brand),var(--ymct-c-brand-deep))!important;font:500 18px/1.4 var(--ymct-font);color:#fff!important}
+.cu-contact .wpcf7-submit.csx-cta:hover{filter:brightness(1.08)}
+.cu-contact .wpcf7-submit.csx-cta:focus-visible{outline:2px solid var(--ymct-c-brand);outline-offset:4px}
+.cu-contact .submitting .wpcf7-submit{pointer-events:none}
+.cu-contact .cu-fine{font:400 15px/1.55 var(--ymct-font);color:var(--ymct-c-ink-gray)}
+.cu-contact .cu-fine a{font-weight:500;color:#127a73}
+.cu-contact .cu-fine a:hover{color:var(--ymct-c-ink)}
+.cu-contact .cu-sent{display:none;align-items:center;gap:18px;padding:20px 22px;border-radius:20px;background:linear-gradient(90deg,#d9fbf8 0%,#f5fdfc 100%)}
+.cu-contact .sent .cu-sent{display:flex}
+.cu-contact .cu-sent h3{margin:0;font:500 22px/1.35 var(--ymct-font);color:var(--ymct-c-ink-black)}
+.cu-contact .cu-sent p{margin-top:4px;font:400 16px/1.55 var(--ymct-font);color:var(--ymct-c-ink-gray)}
+.cu-contact.cu-contact .wpcf7-response-output{font-size:16px;color:var(--ymct-c-ink);border-color:var(--ymct-c-line)!important}
+.cu-contact.cu-contact .sent .wpcf7-response-output{display:none!important}
+
+/* The two pilots a buyer can start alone */
+.csx.cu-alone{padding:0 0 10px}
+.cu-strip{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr) minmax(0,1fr);align-items:center;gap:16px;padding:16px 16px 16px 32px;border-radius:28px;background:linear-gradient(90deg,#d9fbf8 0%,#eefcfb 100%)}
+.cu-strip>p{padding:10px 16px 10px 0;font:400 18px/1.55 var(--ymct-font);color:var(--ymct-c-ink)}
+.cu-strip a{display:flex;align-items:center;gap:16px;min-height:88px;padding:18px;border-radius:20px;background:#fff;box-shadow:inset 0 0 0 1px var(--ymct-c-grey-100);text-decoration:none!important;transition:box-shadow .2s}
+.cu-strip a:hover{box-shadow:inset 0 0 0 1px var(--ymct-c-brand)}
+.cu-strip a>span{flex:1;font:500 18px/1.4 var(--ymct-font);color:var(--ymct-c-ink)}
+.cu-strip .csx-ic{background:linear-gradient(180deg,#dffbf8,#f2fdfc);box-shadow:none}
+.cu-strip a:hover .csx-go{background:linear-gradient(180deg,#bff6f1,#dffbf8)}
+
+/* How a pilot works */
+.cu-steps .csx-intro .csx-tag{margin:0 0 10px;font:500 16px/1.5 var(--ymct-font);color:#127a73}
+.csx.cu-steps{padding-top:70px}
+.cu-steps .csx-path{grid-template-columns:repeat(4,minmax(0,1fr))}
+.cu-steps .csx-path li{background:#fff;box-shadow:inset 0 0 0 1px var(--ymct-c-grey-100)}
+.cu-steps .csx-ic{background:linear-gradient(180deg,#dffbf8,#f2fdfc);box-shadow:none}
+.cu-steps .csx-path h3{font-size:22px}
+.cu-safety{max-width:900px;margin-top:40px!important;font:400 16px/1.6 var(--ymct-font);color:var(--ymct-c-ink-gray)}
+
+@media(min-width:1024px){	/* the text box takes the height that is left, so both sides end together */
+	.cu-contact .cf-panel{display:flex}.cu-contact .wpcf7,.cu-contact .wpcf7-form{display:flex;flex-direction:column;flex:1;min-width:0}
+	.cu-contact .wpcf7-form>label:has(textarea){flex:1}.cu-contact .wpcf7-form>label:has(textarea)>span{flex:1;display:flex}
+	.cu-contact.cu-contact .wpcf7 textarea.wpcf7-textarea.wpcf7-textarea{height:auto;min-height:112px;flex:1}
+}
+@media(max-width:1199px){
+	.cu-contact.cu-contact .cf-copy,.cu-contact.cu-contact .cf-panel{padding:32px 28px}
+	.cu-contact.cu-contact .cf-intro h1{font-size:40px}
+	.cu-strip{grid-template-columns:repeat(2,minmax(0,1fr));padding:24px}.cu-strip>p{grid-column:1/-1;padding:0 0 4px}
+	.cu-steps .csx-path{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:1023px){
+	.cu-contact.cu-contact .cf-box{grid-template-columns:minmax(0,1fr)}
+	.cu-contact .cu-photo{flex:none;height:auto;min-height:0;aspect-ratio:16/8}
+}
+@media(max-width:767px){
+	body .cu-contact.cu-contact .cf-section{padding-bottom:20px!important}
+	.cu-contact.cu-contact .cf-container{padding-top:24px}
+	.cu-contact.cu-contact .cf-box{gap:14px}
+	.cu-contact.cu-contact .cf-copy,.cu-contact.cu-contact .cf-panel{padding:24px 18px;border-radius:24px}
+	.cu-contact.cu-contact .cf-copy{gap:24px}
+	.cu-contact.cu-contact .cf-intro h1{font-size:34px;line-height:1.15}
+	.cu-contact.cu-contact .cf-intro>h1+p{margin-top:14px;font-size:16px}
+	.cu-contact.cu-contact .cf-benefits p{font-size:16px}
+	.cu-contact .cu-photo{aspect-ratio:16/9;border-radius:18px}
+	.cu-contact.cu-contact .wpcf7-list-item label{flex-direction:column;align-items:flex-start;gap:10px;padding:10px 12px 12px 10px;font-size:15px}
+	.cu-contact.cu-contact .ym-lf-row--2{grid-template-columns:minmax(0,1fr)}
+	.cu-send{flex-direction:column;align-items:stretch;gap:16px}
+	body .cu-contact.cu-contact .wpcf7 .wpcf7-submit.csx-cta{width:100%!important}
+	.cu-strip{grid-template-columns:minmax(0,1fr);gap:12px;padding:20px 14px 14px;border-radius:24px}.cu-strip>p{padding:0 6px 6px;font-size:16px}.cu-strip a{min-height:72px;padding:12px 14px}
+	.csx.cu-steps{padding-top:44px}
+	.cu-steps .csx-path{grid-template-columns:minmax(0,1fr)}
+}
