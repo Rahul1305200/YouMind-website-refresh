@@ -1,0 +1,29 @@
+/* For every page of the site, once the Case Studies pages are live: the menu, the footer and the links to the new pages. */
+
+/* The site menu: Resources opens to three plain links */
+.ymct-nav-links .ymct-nav-link{white-space:nowrap}
+.ymct-mega-menu.ymct-mega-menu--links{width:210px;min-width:0;padding:10px;display:flex;flex-direction:column;gap:0;grid-template-columns:none}
+.ymct-mega-menu.ymct-mega-menu--links[hidden]{display:none}
+.ymct-mega-menu--links .ymct-mega-item{display:block;padding:12px 14px;border-radius:12px}
+.ymct-mobile-drawer-heading{margin:18px 0 4px;font:600 13px/1.5 Inter,Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#4a5b6b}
+.ymct-mobile-drawer-link--sub{padding-left:14px!important}
+
+/* The live footer lets "Example Integrations" run off small phones; keep it on the screen. The closed phone menu casts no shadow. */
+.ymct-mobile-drawer[aria-hidden="true"]{box-shadow:none}
+@media(max-width:430px){
+	.ymct-new-footer .ymct-nf__pair .ymct-nf__column:last-child{width:auto;flex:0 1 auto}
+	.ymct-new-footer .ymct-nf__pair .ymct-nf__links{width:auto;min-width:0}
+	.ymct-new-footer .ymct-nf__link{white-space:normal!important}
+}
+
+/* Links to the case studies on existing pages */
+.cs-link{box-sizing:border-box;display:flex;width:100%;align-items:center;justify-content:space-between;gap:24px;max-width:1180px;margin:32px auto 0;padding:22px 26px;border-radius:20px;background:#fff;box-shadow:inset 0 0 0 1px #d5e2e5;font-family:Inter,Arial,sans-serif;text-align:left;text-decoration:none!important;transition:background-color .2s}
+.cs-link:hover{background:#eaf6f5}
+.cs-link:focus-visible,.cs-line a:focus-visible{outline:2px solid #0f766e;outline-offset:3px}
+.cs-link span{display:block}
+.cs-link-title{font-size:20px;font-weight:500;line-height:1.35;color:#031728}
+.cs-link-more{flex:none;font-size:16px;font-weight:500;line-height:1.5;color:#0f766e}
+p.cs-line.cs-line{margin:16px 0 0;font:400 18px/1.5 Inter,Arial,sans-serif;color:#33475a}
+p.cs-line.cs-line a{color:#0f766e!important;font-weight:500;text-decoration:underline!important;text-underline-offset:4px}
+p.cs-line.cs-line--center{margin-top:32px;text-align:center}
+@media(max-width:600px){.cs-link{display:block;padding:20px 22px}.cs-link-title{font-size:18px}.cs-link-more{margin-top:8px}p.cs-line.cs-line{font-size:16px}}
