@@ -1,0 +1,21 @@
+/* For every page of the site: the menu and the footer of task 208. Load it after site-wide.css. */
+.ymct-header button.ymct-nav-link{appearance:none;font:inherit;cursor:pointer}
+.ymct-header .ymct-btn-contact.is-current span:first-child{color:var(--ymct-c-brand)}
+.ymct-header .ymct-mega-item{grid-template-rows:auto 1fr}
+.ymct-header .ymct-mega-item .ymct-mega-desc{font-size:13px;line-height:1.4}
+/* 980px and under: the Menu button, as in the component sheet (the header does this from 900px) */
+@media(min-width:901px) and (max-width:980px){
+	.ymct-header .ymct-nav-links,.ymct-header .ymct-mega-menu{display:none!important}
+	.ymct-header .ymct-btn-contact{display:none}
+	.ymct-header button.ymct-nav-menu-btn{display:inline-flex!important;align-items:center;justify-content:center;width:44px;height:44px;margin-left:auto;border-radius:100px;background:var(--ymct-c-white);color:var(--ymct-c-ink-charcoal);border:1px solid rgba(0,0,0,.04)}
+}
+/* Phone menu */
+body .ymct-header .ymct-mobile-drawer .ymct-mobile-drawer-body a.ymct-mobile-drawer-link.ymct-mobile-drawer-link--sub{padding:9px 8px 9px 28px!important;color:var(--ymct-c-ink-gray)}
+body .ymct-header .ymct-mobile-drawer p.ymct-mobile-drawer-title{margin:0!important;padding:12px 8px!important;background:none!important;color:var(--ymct-c-ink)!important;cursor:default}
+/* Footer */
+.ymct-new-footer .ymct-nf p.ymct-nf__safety.ymct-nf__safety{max-width:980px;margin:56px 0 0!important;font:400 16px/1.6 var(--ymct-font)!important;color:rgba(255,255,255,.88)!important}
+.ymct-new-footer .ymct-nf__safety+.ymct-nf__bottom.ymct-nf__bottom{margin-top:36px}
+@media(max-width:767px){
+	.ymct-new-footer .ymct-nf p.ymct-nf__safety.ymct-nf__safety{margin-top:36px!important;font-size:15px!important}
+	.ymct-new-footer .ymct-nf.ymct-nf{padding-top:28px!important;padding-bottom:36px!important}
+}

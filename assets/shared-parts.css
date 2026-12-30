@@ -1,0 +1,27 @@
+/* The page of shared parts: only the titles and the small extras. The parts have their styles in the page files. */
+.csx.sp-top{padding:70px 0 10px}
+.sp-top h1{margin:0;font:500 56px/1.1 var(--ymct-font);letter-spacing:-.02em;color:var(--ymct-c-ink-900)}
+.sp-top p{max-width:720px;margin-top:18px;font:400 18px/1.6 var(--ymct-font);color:var(--ymct-c-ink-gray)}
+.sp-part{padding:64px 0 0}
+.sp-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 18px;margin-bottom:24px}
+.sp-head h2{margin:0;font:500 26px/1.3 var(--ymct-font);color:var(--ymct-c-ink-900)}
+.sp-head p{margin:0;font:400 16px/1.5 var(--ymct-font);color:#127a73}
+.sp-part>.csx{padding:0!important}
+.sp-row{display:flex;flex-wrap:wrap;align-items:center;gap:20px 32px}.sp-gap{display:grid;gap:20px}.sp-gap>*{margin-top:0!important}
+.sp-dark{padding:20px 24px;border-radius:20px;background:var(--ymct-c-brand-navy)}
+.of-tags.of-tags{margin-top:0}.of-tags.sp-tags--dark span{color:var(--ymct-c-brand-glow)}.of-tags.sp-tags--dark span::before{filter:brightness(0) invert(1)}
+.sp-link{display:inline-flex;align-items:center;justify-content:space-between;gap:14px;font:500 17px/1.4 var(--ymct-font);color:var(--ymct-c-ink)!important;text-decoration:none!important}
+.sp-link--dark{color:#fff!important}.sp-link--dark .csx-go{background:#fff}
+.hm-way .of-tags{margin:-12px 0 20px}.hm-way .sp-link{margin-bottom:24px}
+#c-tiles .hm-tiles{margin-bottom:20px}
+#c-steps>.csx+.csx{margin-top:56px}
+#c-label .csx-tag{color:#127a73}
+.sp-trail.sp-trail{padding:0;background:none}
+.sp-part :is(.sh-section,.cf-section){padding-top:50px!important}
+.sp-part+.sp-part .sh-section{overflow:hidden}
+#c-hero>.ymct-split-hero+.ymct-split-hero{margin-top:20px}
+.sp-icons{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:14px;padding-bottom:90px!important}
+.sp-icons li{display:grid;justify-items:center;gap:10px;padding:20px 6px;border-radius:18px;background:var(--ymct-c-mist);color:#127a73}
+.sp-icons svg{width:28px;height:28px}.sp-icons span{font:400 15px/1.3 var(--ymct-font);color:var(--ymct-c-ink)}
+@media(max-width:1023px){.sp-icons{grid-template-columns:repeat(5,minmax(0,1fr))}}
+@media(max-width:767px){.csx.sp-top{padding-top:36px}.sp-top h1{font-size:36px}.sp-part{padding-top:44px}.sp-icons{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;padding-bottom:50px!important}}

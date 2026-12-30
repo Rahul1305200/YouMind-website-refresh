@@ -6,6 +6,7 @@ The pages of the refresh, in the site's own design: its widgets, colors, photos 
 | --- | --- | --- | --- |
 | 212 | Start a hotel pilot | `hotel-pilot/index.html` | `/hotel-pilot/` |
 | 210 (and 196) | Offerings | `offerings/index.html` | `/offerings/` |
+| 208 | Menu, footer and the shared parts | `shared-parts/index.html` | not a page of the site |
 | 209 (replaces 201) | Home | `home/index.html` | `/` |
 | 213 (replaces 198) | Contact | `contact-us/index.html` | `/contact-us/` |
 
@@ -26,7 +27,7 @@ The pages of the refresh, in the site's own design: its widgets, colors, photos 
 - Two labels in capitals are shown in normal case.
 - The first question is open, like the site's own FAQ. In the reference all are closed.
 - The QR code on the room card is a real one. It opens `/hospitality/`, like the button "See what guests get". In the reference it is a drawing.
-- The menu and the footer are the ones of task 194. The new menu and footer of the refresh are task 208.
+- The menu and the footer are the ones of task 208.
 
 ## Offerings: to apply on WordPress
 
@@ -84,3 +85,24 @@ The pages of the refresh, in the site's own design: its widgets, colors, photos 
 8. Then close tasks 209 and 201.
 
 **What differs from Keith's files:** the look, with photos and icons. His labels in capitals are shown in normal case, the first question is open like the site's own FAQ, and whole cards are links. The words, their order, the figures and the addresses are his.
+
+## Menu, footer and shared parts (task 208): apply this first
+
+**Menu**
+1. The order stays. In the Offerings list, change the six names, their lines and their order to the ones in our file. The icons stay.
+2. **The Science** becomes a plain link to `/science/`. Its list goes away: the six science pages are all linked from that page. (Build sheet P1-04 and the reference HTML show it so.)
+3. **Resources** is a button that only opens its list. It has no page of its own.
+4. On a phone both lists show open under their headings, without the one-line descriptions.
+5. From 980px down the "Menu" button shows. The header widget does this from 900px today; `assets/menu-footer.css` changes it.
+6. The item of the section you are in gets the class `is-current` and `aria-current="page"`. Offerings also marks its six pages and `/hotel-pilot/`.
+
+**Footer**
+7. Add "Disclaimer" (`/disclaimer/`) under Privacy Policy, and the safety line under the links. Point "Testimonials" to `/testimonials/`. Every other link stays.
+8. University Research and Data and safety come in when their pages are live (phase 2).
+9. **Then take the same safety line out of the pages that have it above the footer today** (Offerings, Start a hotel pilot, the Case Studies pages), so that it shows once.
+
+**Files for every page:** `assets/menu-footer.css` (after `site-wide.css`) and `assets/menu-lists.js` (after the header's own script). The script opens the lists with the keyboard and with a tap, and closes them with Escape.
+
+**The parts:** `shared-parts/index.html` shows all 17 parts of the component sheet P1-60 in the site's design, with the name of the widget where the site has one. It is for the team: do not publish it. Keith's 20 icons are in `assets/icons/`.
+
+**What differs from Keith's files:** the look of the parts. They use the site's own widgets, colors and icons; his 20 icons are on the page of parts, not on the pages.
