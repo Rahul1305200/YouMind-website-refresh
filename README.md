@@ -8,6 +8,7 @@ The pages of the refresh, in the site's own design: its widgets, colors, photos 
 | 210 (and 196) | Offerings | `offerings/index.html` | `/offerings/` |
 | 208 | Menu, footer and the shared parts | `shared-parts/index.html` | not a page of the site |
 | 209 (replaces 201) | Home | `home/index.html` | `/` |
+| 211 | Hospitality | `hospitality/index.html` | `/hospitality/` |
 | 213 (replaces 198) | Contact | `contact-us/index.html` | `/contact-us/` |
 
 ## Start a hotel pilot: to apply on WordPress
@@ -106,3 +107,15 @@ The pages of the refresh, in the site's own design: its widgets, colors, photos 
 **The parts:** `shared-parts/index.html` shows all 17 parts of the component sheet P1-60 in the site's design, with the name of the widget where the site has one. It is for the team: do not publish it. Keith's 20 icons are in `assets/icons/`.
 
 **What differs from Keith's files:** the look of the parts. They use the site's own widgets, colors and icons; his 20 icons are on the page of parts, not on the pages.
+
+## Hospitality: to apply on WordPress
+
+1. This replaces what is on `/hospitality/` today. Keep the address, and **keep the old page as a draft:** its research sections go to Hospitality Science and twelve questions go to Faqs later.
+2. **First make sure that a hotel's answers arrive.** The main button opens `/hotel-pilot/`, and the sign-up form behind that page must be ready, or its buttons must go to `/contact-us/`.
+3. Take everything inside `<main class="csx-page">` and keep that class around it. Load, in this order: `assets/youmind-pages.css`, `hotel-pilot.css`, `offerings.css`, `home.css`, `hospitality.css`. The hero is the Split Hero widget, the questions are the FAQ widget and the last band is the CTA Band widget.
+4. Upload the pictures and icons from `assets/images/` and change the paths.
+5. Take the title, the description, the canonical address and the three schema blocks from the `<head>`, as they are.
+6. "All hotel questions" goes to `/faqs/`. Change it to `/faqs/#hotels` when the Faqs page has its Hotels group (phase 2).
+7. "Customized" is the sound from the room card, "personalized" is only the program from a voice check-in. Do not swap the two words.
+
+**What differs from Keith's files:** the look, with photos and icons. The first question is open, and his labels in capitals are shown in normal case. The words, their order, the figures and the addresses are his.

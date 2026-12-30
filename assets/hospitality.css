@@ -1,0 +1,19 @@
+/* Hospitality: only what this page adds. It also loads hotel-pilot.css (room card), offerings.css (tags) and home.css (cards). */
+.ho-hero .csx-tag{color:#127a73}
+.sh-art.hp-art.ho-art .csx-photo{object-position:50% 20%}
+.hm-way .csx-actions{margin-bottom:26px}
+.hm-way .of-tags{margin:-10px 0 24px}
+.ho-tags--dark.ho-tags--dark span{color:var(--ymct-c-brand-glow)}
+.ho-tags--dark.ho-tags--dark span::before{filter:brightness(0) invert(1)}
+.hm-way--dark .hm-way-photo.ho-home{object-position:50% 22%}
+.ho-between{margin-top:26px!important;font:400 18px/1.6 var(--ymct-font);color:var(--ymct-c-ink)}
+.ho-where .hm-tile:hover{box-shadow:inset 0 0 0 1px var(--ymct-c-grey-100)}
+.csx.ho-sees{padding-bottom:10px}
+.ho-sees-top{margin-bottom:36px}
+.ho-sees-top .csx-tag{margin-bottom:10px}
+.ho-sees .hm-figures{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr) minmax(0,1fr)}
+.ho-sees .hm-figures .csx-actions{margin-top:22px}
+.ho-say>.csx-tag+p{margin-top:54px;font:500 22px/1.45 var(--ymct-font);color:#fff}
+@media(max-width:1199px){.ho-say>.csx-tag+p{margin-top:40px;font-size:19px}}
+@media(max-width:1023px){.ho-sees .hm-figures{grid-template-columns:minmax(0,1fr)}.ho-say>.csx-tag+p{margin-top:40px}}
+@media(max-width:767px){.ho-sees-top{margin-bottom:22px;padding:0 6px}.hm-way .csx-actions{margin-bottom:20px}.ho-between{font-size:16px}.ho-where .hm-tile h3{align-self:end}}
