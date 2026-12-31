@@ -11,16 +11,14 @@
 .hm-card{position:absolute;left:22px;right:22px;bottom:22px;display:flex;align-items:center;gap:26px;padding:20px 26px;border-radius:24px;background:var(--ymct-c-brand-navy);box-shadow:0 18px 44px rgba(2,16,25,.28)}
 .hm-card p{font:500 19px/1.45 var(--ymct-font);color:#fff}
 .hm-wave{display:flex;flex:none;align-items:center;gap:5px;height:76px}
-.hm-wave i{display:block;width:6px;border-radius:4px;background:#2fbfae;animation:hm-wave 2.8s ease-in-out infinite}
-.hm-wave i:is(:nth-child(1),:nth-child(13)){height:22%;animation-delay:-.2s}
-.hm-wave i:is(:nth-child(2),:nth-child(12)){height:46%;animation-delay:-.6s}
-.hm-wave i:is(:nth-child(3),:nth-child(11)){height:77%;background:#5fe0d2;animation-delay:-1s}
-.hm-wave i:is(:nth-child(4),:nth-child(10)){height:100%;background:#5fe0d2;animation-delay:-1.4s}
-.hm-wave i:is(:nth-child(5),:nth-child(9)){height:64%;animation-delay:-1.8s}
-.hm-wave i:is(:nth-child(6),:nth-child(8)){height:92%;background:#5fe0d2;animation-delay:-2.2s}
-.hm-wave i:nth-child(7){height:100%;background:#9af2e8;animation-delay:-2.6s}
-@keyframes hm-wave{50%{transform:scaleY(.62)}}
-@media(prefers-reduced-motion:reduce){.hm-wave i{animation:none}}
+.hm-wave i{display:block;width:6px;border-radius:4px;background:#2fbfae}
+.hm-wave i:is(:nth-child(1),:nth-child(13)){height:22%}
+.hm-wave i:is(:nth-child(2),:nth-child(12)){height:46%}
+.hm-wave i:is(:nth-child(3),:nth-child(11)){height:77%;background:#5fe0d2}
+.hm-wave i:is(:nth-child(4),:nth-child(10)){height:100%;background:#5fe0d2}
+.hm-wave i:is(:nth-child(5),:nth-child(9)){height:64%}
+.hm-wave i:is(:nth-child(6),:nth-child(8)){height:92%;background:#5fe0d2}
+.hm-wave i:nth-child(7){height:100%;background:#9af2e8}
 
 /* 2. Two ways */
 .csx.hm-ways{padding:30px 0 40px}
