@@ -11,16 +11,18 @@ The pages of the refresh, in the site's own design: its widgets, colors, photos 
 | 211 | Hospitality | `hospitality/index.html` | `/hospitality/` |
 | 213 (replaces 198) | Contact | `contact-us/index.html` | `/contact-us/` |
 
+**The previews are hidden from Google** with a `robots` line in the `<head>`. Do not copy that line to the site, except on `/hotel-pilot/`: that page stays hidden until Keith says so.
+
 ## Start a hotel pilot: to apply on WordPress
 
 1. Create the page at `/hotel-pilot/`. Take everything inside `<main class="csx-page">`, keep that class around it, and load `assets/youmind-pages.css` and then `assets/hotel-pilot.css`. `youmind-pages.css` is the same file as `case-studies.css` of the Case Studies pages: load it once.
 2. Where the site has the widget, use it: Split Hero, Metrics Block, FAQ and CTA Band. A comment in the HTML names each one. The parts with `csx-` and `hp-` classes have no widget; paste them as HTML.
 3. Upload the pictures and icons from `assets/images/` and change the paths.
 4. Take the title, the description, the canonical address and the three schema blocks from the `<head>`, as they are.
-5. **Two buttons open the sign-up form.** They point to the test address now. Change both when the form has its address on a YouMind domain.
+5. **The two buttons "Open the sign-up form" go to `/contact-us/`** until the form is live (Keith, 31 December). Then both get the address of the form.
 6. "All hotel questions" goes to `/faqs/`. Change it to `/faqs/#hotels` when the Faqs page has its Hotels group (phase 2).
 7. The Case Studies link in the menu works once task 194 is live.
-8. Add the page to the sitemap.
+8. Keep the page hidden from Google (`noindex`) and out of the sitemap until Keith says so.
 
 ## What differs from Keith's files
 
@@ -68,7 +70,8 @@ The pages of the refresh, in the site's own design: its widgets, colors, photos 
 7. The mail: section 3 of the forms sheet P1-65 has the receiving address, the sender name and the reply address. The subject is `[about]: [first-name] [last-name], [organization]`. No automatic email goes to the visitor.
 8. "Start a clinic pilot" goes to `/contact-us/` until `/clinic-pilot/` is live (phase 2). "Start a hotel pilot" needs task 212 live.
 9. Take the title, the description, the canonical address and the two schema blocks from the `<head>`, as they are.
-10. Test: send one message as "Clinic" and one as "Hotel or spa", and open `/contact-us/#next`. It opens on "How a pilot works". Then close tasks 213 and 198.
+10. **The page must not move sideways.** The Contact Form widget is as wide as the window with its scroll bar. The first rule in `assets/contact-us.css` puts that right.
+11. Test: send one message as "Clinic" and one as "Hotel or spa", and open `/contact-us/#next`. It opens on "How a pilot works". Then close tasks 213 and 198.
 
 **Please answer in task 213:** which address receives the form today?
 

@@ -1,4 +1,6 @@
 /* Contact: only what this page adds to the Contact Form widget and youmind-pages.css */
+/* The widget is as wide as the window with its scroll bar, so the page moved sideways a little. Now it is as wide as the page. */
+.ymct-contact-form.cu-contact.alignfull{width:100%;max-width:100%!important;margin-left:0!important;margin-right:0!important}
 body .cu-contact.cu-contact .cf-section{padding-bottom:40px!important}
 .cu-contact.cu-contact .cf-container{padding-top:48px}
 .cu-contact.cu-contact .cf-box{grid-template-columns:minmax(0,560fr) minmax(0,700fr);gap:20px;border-radius:0;background:none;box-shadow:none;overflow:visible}

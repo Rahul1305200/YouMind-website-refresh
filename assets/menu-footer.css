@@ -19,3 +19,9 @@ body .ymct-header .ymct-mobile-drawer p.ymct-mobile-drawer-title{margin:0!import
 	.ymct-new-footer .ymct-nf p.ymct-nf__safety.ymct-nf__safety{margin-top:36px!important;font-size:15px!important}
 	.ymct-new-footer .ymct-nf.ymct-nf{padding-top:28px!important;padding-bottom:36px!important}
 }
+/* Footer on a phone or tablet: "Example Integrations" was wider than its column, so the page moved sideways. The column is now as wide as its links. */
+@media(max-width:767px){
+	.ymct-new-footer .ymct-nf__pair .ymct-nf__column:last-child{width:auto!important;min-width:0;max-width:none!important;flex:0 1 auto!important}
+	.ymct-new-footer .ymct-nf__pair .ymct-nf__links,.ymct-new-footer .ymct-nf__pair .ymct-nf__link{width:auto!important;min-width:0!important;max-width:100%}
+}
+@media(max-width:340px){.ymct-new-footer .ymct-nf__pair{gap:12px!important}.ymct-new-footer .ymct-nf__pair .ymct-nf__column{width:auto!important;min-width:0!important;flex:0 1 auto!important}.ymct-new-footer .ymct-nf__pair .ymct-nf__heading.ymct-nf__heading{font-size:18px!important}}
