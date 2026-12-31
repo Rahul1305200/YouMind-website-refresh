@@ -1,0 +1,44 @@
+@font-face{font-family:Inter;src:url(inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
+/* Nerv. green #163A39 and cream #F3EFE6 are the colors of the logo files. --p goes from 0 to 1 during the session. */
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--p:0;--cream:#f3efe6;--horizon:63%}
+html,body{height:100%}
+body{position:relative;min-height:560px;overflow:hidden;font:400 17px/1.5 Inter,Arial,sans-serif;color:var(--cream);background:#163a39;-webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:2px solid var(--cream);outline-offset:5px}
+.sky,.sky i,.sea svg{position:absolute;inset:0}
+.sky{background:radial-gradient(120% 60% at 50% calc(var(--horizon) - 4%),#e3b98a 0,#9d9a7d 26%,#4c7a70 52%,#1f514e 78%,#163a39 100%)}
+.night{background:linear-gradient(#071a1c,#0f2f30 70%,#1d4a48);opacity:calc(var(--p)*.96)}
+.stars{height:50%;opacity:calc((var(--p) - .55)*2.2);background:radial-gradient(1.5px 1.5px at 12% 24%,#f3efe6,transparent),radial-gradient(1.2px 1.2px at 28% 62%,#f3efe6,transparent),radial-gradient(1.6px 1.6px at 46% 18%,#f3efe6,transparent),radial-gradient(1.2px 1.2px at 63% 48%,#f3efe6,transparent),radial-gradient(1.7px 1.7px at 78% 26%,#f3efe6,transparent),radial-gradient(1.2px 1.2px at 90% 66%,#f3efe6,transparent),radial-gradient(1.2px 1.2px at 8% 78%,#f3efe6,transparent)}
+header{position:relative;z-index:3;display:flex;align-items:center;justify-content:center;gap:20px;padding:max(30px,env(safe-area-inset-top)) 20px 0;font-size:20px}
+header span{opacity:.7}
+.nerv{height:25px;width:auto}.ym{height:50px;width:auto;filter:brightness(0) invert(1)}
+.words{position:absolute;z-index:3;left:24px;right:24px;top:clamp(108px,17%,170px);text-align:center;transition:opacity .8s}
+h1{font-weight:500;font-size:clamp(34px,9.6vw,52px);line-height:1.1;letter-spacing:-.03em;text-wrap:balance}
+.words p{margin-top:12px;font-size:19px;opacity:.92}
+
+/* The sun: it is the play button, and it sets behind the sea while the session plays */
+.sun{position:absolute;z-index:1;left:50%;top:calc(47% + var(--p)*34%);display:grid;place-items:center;width:148px;height:148px;margin:-74px 0 0 -74px;border-radius:50%;background:radial-gradient(circle at 50% 35%,#fffaf0,#f8dfb6 62%,#efc58e);color:#163a39;box-shadow:0 0 0 20px rgba(255,238,205,.14),0 0 0 48px rgba(255,238,205,.08),0 0 110px 30px rgba(255,214,160,.38)}
+.sun svg{transition:opacity .6s;transform:translateX(2px)}
+[data-state=ready] .sun{animation:glow 5s ease-in-out infinite}@keyframes glow{50%{box-shadow:0 0 0 26px rgba(255,238,205,.17),0 0 0 62px rgba(255,238,205,.07),0 0 130px 40px rgba(255,214,160,.45)}}
+.sea{position:absolute;z-index:2;left:0;right:0;top:var(--horizon);bottom:0;overflow:hidden;pointer-events:none}
+.sea svg{width:150%;height:100%;left:-25%;animation:swell 16s ease-in-out infinite alternate}.sea svg:nth-child(2){top:16%;animation-duration:21s;animation-direction:alternate-reverse}.sea svg:nth-child(3){top:36%;animation-duration:27s}
+.sea svg{inset:auto;position:absolute;left:-25%;top:0}.sea svg:nth-child(2){top:14%}.sea svg:nth-child(3){top:32%}
+@keyframes swell{from{transform:translateX(-5%)}to{transform:translateX(5%)}}
+
+footer{position:absolute;z-index:4;left:0;right:0;bottom:0;display:flex;flex-direction:column;align-items:center;gap:20px;max-width:440px;margin:0 auto;padding:0 28px max(24px,env(safe-area-inset-bottom));text-align:center}
+.how{font-size:19px;line-height:1.45;max-width:280px;text-wrap:balance}
+.small{font-size:14px;line-height:1.5;color:rgba(243,239,230,.82)}.small a{color:var(--cream);font-weight:500;text-decoration:none}.small a:hover{text-decoration:underline}
+.pause{display:none;min-width:150px;min-height:56px;padding:0 30px;border-radius:100px;background:var(--cream);color:#163a39;font-weight:500;font-size:18px}
+.skip{min-height:44px;margin:-8px 0 -10px;font-size:14px;color:rgba(243,239,230,.82)}
+
+/* While it plays only the sea, the sun and one button stay */
+[data-state=playing] .sun,[data-state=paused] .sun,[data-state=done] .sun{pointer-events:none}
+[data-state=playing] .sun svg,[data-state=paused] .sun svg,[data-state=done] .sun svg{opacity:0}
+[data-state=playing] :is(.how,.small),[data-state=paused] :is(.how,.small),[data-state=done] .small,[data-state=closed] :is(.how,.sun,.skip){display:none}
+[data-state=playing] .pause,[data-state=paused] .pause,[data-state=done] .pause{display:block}
+[data-state=playing] .pause{background:rgba(243,239,230,.14);color:var(--cream)}
+[data-state=playing] footer,[data-state=paused] footer,[data-state=done] footer{padding-bottom:max(52px,env(safe-area-inset-bottom))}
+[data-state=loading] .sun svg{opacity:.25}
+@media(max-height:640px){.words{top:92px}h1{font-size:32px}.sun{width:118px;height:118px;margin:-59px 0 0 -59px}.how{font-size:17px}footer{gap:12px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
