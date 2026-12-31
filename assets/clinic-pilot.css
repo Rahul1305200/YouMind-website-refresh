@@ -1,0 +1,107 @@
+/* Start a clinic pilot: only what this page adds to youmind-pages.css, hotel-pilot.css and contact-us.css */
+.cp-copy .sh-heading.sh-heading{font-size:54px!important;line-height:1.1!important}
+.cp-art .csx-photo{object-position:58% 40%}
+.hp-card.cp-card{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px 20px;padding:20px 22px}
+.cp-card .hp-card-title.hp-card-title{margin:2px 0 0}
+.cp-card>p{grid-column:1/-1}
+.cp-tracks{display:flex;gap:8px;margin:0;padding:0;list-style:none}
+.cp-tracks li{display:grid;place-items:center;align-content:center;min-width:76px;padding:10px 8px 8px;border-radius:16px;background:rgba(255,255,255,.1);color:#fff}
+.cp-tracks b{font:500 26px/1.1 var(--ymct-font)!important;letter-spacing:-.01em}
+.cp-tracks span{font:400 14px/1.4 var(--ymct-font);color:rgba(236,247,249,.86)}
+
+.cp-patient .csx-path{grid-template-columns:repeat(4,minmax(0,1fr))}
+
+.cp-gets-in{display:grid;grid-template-columns:minmax(0,480px) minmax(0,1fr);gap:64px;align-items:center}
+.cp-gets-in>.csx-photo{height:100%;max-height:640px;object-position:50% 30%}
+.cp-gets .csx-intro{margin-bottom:28px}
+.cp-list{display:grid;gap:12px;margin:0;padding:0;list-style:none}
+.cp-list li{display:flex;gap:20px;padding:24px;border-radius:24px;background:#fff;box-shadow:inset 0 0 0 1px var(--ymct-c-grey-100)}
+.cp-list .csx-ic,.cp-record .csx-ic{background:linear-gradient(180deg,#dffbf8,#f2fdfc);box-shadow:none}
+.cp-list h3{font:500 22px/1.35 var(--ymct-font);color:var(--ymct-c-ink-black)}
+.cp-list p{margin-top:6px;font:400 16px/1.6 var(--ymct-font);color:var(--ymct-c-ink-gray)}
+.cp-record{display:flex;align-items:center;gap:24px;margin-top:28px;padding:22px 26px;border-radius:28px;background:#fff;box-shadow:inset 0 0 0 1px var(--ymct-c-grey-100)}
+.cp-record p{flex:1;font:400 18px/1.55 var(--ymct-font);color:var(--ymct-c-ink)}
+.cp-record .csx-cta{flex:none}
+
+/* The form */
+.cp-form.cp-form{scroll-margin-top:20px}
+body .cp-form.cu-contact.cu-contact .cf-section{overflow:visible!important}
+.cp-form.cu-contact.cu-contact .cf-container{padding-top:72px}
+.cp-form.cu-contact .cf-intro h2{font:500 44px/1.14 var(--ymct-font);letter-spacing:-.02em;color:#fff}
+.cp-form.cu-contact .cf-intro>h2+p{margin-top:18px;font:400 18px/1.6 var(--ymct-font);color:rgba(236,247,249,.9)}
+.cp-form.cu-contact.cu-contact .wpcf7-form{gap:28px}
+.cp-form .cp-wide{grid-column:1/-1}
+.cp-form.cu-contact.cu-contact .wpcf7 select{width:100%;height:52px;padding:0 44px 0 16px;border:0;border-radius:14px;appearance:none;-webkit-appearance:none;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='none' stroke='%23127a73' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m3.5 6 4.5 4.5L12.5 6'/%3E%3C/svg%3E") right 16px center/16px no-repeat;box-shadow:inset 0 0 0 1px #8596a0;font:400 16px/1.6 var(--ymct-font);color:var(--ymct-c-ink)!important;-webkit-text-fill-color:var(--ymct-c-ink)!important;cursor:pointer}
+.cp-form.cu-contact.cu-contact .wpcf7 select:has(option[value=""]:checked){-webkit-text-fill-color:#4a5b6b!important}
+.cp-form.cu-contact.cu-contact .wpcf7 select:focus{outline:2px solid var(--ymct-c-brand);outline-offset:1px}
+.cp-form.cu-contact.cu-contact .wpcf7 select:is(:user-invalid,.wpcf7-not-valid){box-shadow:inset 0 0 0 2px #b3261e}
+.cp-form.cu-contact.cu-contact .wpcf7-list-item label{min-height:52px;padding:8px 14px 8px 16px}
+.cp-form.cu-contact.cu-contact .wpcf7-list-item label:has(:checked){font-weight:400}
+.cp-form.cu-contact .wpcf7-list-item label::before{order:2;margin-left:auto;width:20px;height:20px;border-radius:50%;background:#fff;box-shadow:inset 0 0 0 1.5px #8596a0}
+.cp-form.cu-contact .wpcf7-checkbox .wpcf7-list-item label::before{border-radius:6px}
+.cp-form.cu-contact .wpcf7-list-item label:has(:checked)::before{background:var(--ymct-c-brand) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' fill='none' stroke='%23fff' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m2.4 6.4 2.4 2.4 4.8-5.2'/%3E%3C/svg%3E") center/12px no-repeat;box-shadow:none}
+.cp-three.cu-about .wpcf7-radio{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(min-width:1024px){.cp-form.cu-contact.cu-contact .cp-three .wpcf7-list-item label{gap:6px;padding:8px 12px 8px 14px;font-size:15.5px}}
+.cp-form .cu-sent.cu-sent{align-items:flex-start}
+.cp-form .cu-sent .hp-list{margin:14px 0 0;padding:0;gap:10px;list-style:none}
+/* The lists "Your role" and "When would you like to go live?", with icons (clinic-pilot.js) */
+.cp-pick{position:relative;display:block}
+.cp-form.cu-contact.cu-contact .wpcf7 .cp-pick select{position:absolute;inset:0;opacity:0;pointer-events:none}
+body .cp-form.cu-contact.cu-contact .wpcf7 .cp-pick .cp-pick-btn{position:relative!important;display:flex!important;align-items:center!important;gap:12px!important;width:100%!important;height:52px!important;margin:0!important;padding:6px 44px 6px 16px!important;border:0!important;border-radius:14px!important;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='none' stroke='%23127a73' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m3.5 6 4.5 4.5L12.5 6'/%3E%3C/svg%3E") right 16px center/16px no-repeat!important;box-shadow:inset 0 0 0 1px #8596a0!important;font:400 16px/1.3 var(--ymct-font)!important;letter-spacing:0!important;text-align:left!important;text-transform:none!important;color:#4a5b6b!important;cursor:pointer!important}
+body .cp-form.cu-contact.cu-contact .wpcf7 .cp-pick .cp-pick-btn.is-set{padding-left:8px!important;color:var(--ymct-c-ink)!important}
+body .cp-form.cu-contact.cu-contact .wpcf7 .cp-pick .cp-pick-btn:is(:focus-visible,[aria-expanded=true]){outline:2px solid var(--ymct-c-brand)!important;outline-offset:1px!important}
+body .cp-form.cu-contact.cu-contact .wpcf7 .cp-pick:has(select:is(:user-invalid,.wpcf7-not-valid)) .cp-pick-btn{box-shadow:inset 0 0 0 2px #b3261e!important}
+.cp-pick-list.cp-pick-list{position:absolute;z-index:20;left:0;right:0;top:calc(100% + 8px);display:grid;gap:2px;max-height:460px;margin:0;padding:8px;overflow-y:auto;border-radius:18px;background:#fff;box-shadow:0 0 0 1px var(--ymct-c-grey-100),0 20px 48px rgba(2,16,25,.18);list-style:none}
+.cp-pick-list[hidden]{display:none!important}
+.cp-pick-list li{position:relative;display:flex;align-items:center;gap:12px;min-height:46px;margin:0;padding:5px 34px 5px 6px;border-radius:12px;font:400 16px/1.3 var(--ymct-font);color:var(--ymct-c-ink);cursor:pointer}
+.cp-pick-list li.is-at{background:var(--ymct-c-teal-wash)}
+.cp-pick-list li[aria-selected=true]{background:url(images/check.svg) right 14px center/18px no-repeat,linear-gradient(90deg,#d9fbf8 0%,#f2fdfc 100%);font-weight:500}
+/* An icon in a box: ::before is the box, ::after the icon, a mask in the site's teal */
+:is(.cp-pick-list li,.cp-pick .cp-pick-btn.is-set,.cp-types .wpcf7-list-item-label)::before{content:"";flex:none;width:36px;height:36px;border-radius:10px;background:linear-gradient(180deg,#dffbf8,#effcfb)}
+:is(.cp-pick-list li,.cp-pick .cp-pick-btn.is-set,.cp-types .wpcf7-list-item-label)::after{content:"";position:absolute;left:var(--at,14px);top:50%;width:20px;height:20px;margin-top:-10px;background:linear-gradient(180deg,var(--ymct-c-brand),var(--ymct-c-brand-deep));-webkit-mask:var(--ic) center/contain no-repeat;mask:var(--ic) center/contain no-repeat}
+.cp-pick .cp-pick-btn.is-set{--at:16px}.cp-types .wpcf7-list-item-label{--at:8px;position:relative}.cp-types .wpcf7-list-item-label::before{background:#fff}
+.cp-pick--role :is(li:nth-child(1),.cp-pick-btn[data-i="1"]){--ic:url(images/mega-corporate-organizational.svg)}
+.cp-pick--role :is(li:nth-child(2),.cp-pick-btn[data-i="2"]){--ic:url(images/mega-healthcare.svg)}
+.cp-pick--role :is(li:nth-child(3),.cp-pick-btn[data-i="3"]){--ic:url(icons/youmind-icon-doc.svg)}
+.cp-pick--role :is(li:nth-child(4),.cp-pick-btn[data-i="4"]){--ic:url(images/mega-elite-athletics.svg)}
+.cp-pick--role :is(li:nth-child(5),.cp-pick-btn[data-i="5"]){--ic:url(icons/youmind-icon-bed.svg)}
+.cp-pick--role :is(li:nth-child(6),.cp-pick-btn[data-i="6"]){--ic:url(icons/youmind-icon-team.svg)}
+.cp-pick--role :is(li:nth-child(7),.cp-pick-btn[data-i="7"]){--ic:url(images/mega-science-organizational-performance.svg)}
+.cp-pick--role :is(li:nth-child(8),.cp-pick-btn[data-i="8"]){--ic:url(images/offerings-organizational-performance-black.svg)}
+.cp-pick--go-live :is(li,.cp-pick-btn){--ic:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='3' y='5' width='18' height='16' rx='3'/%3E%3Cpath d='M3 10h18M8 3v4M16 3v4'/%3E%3C/svg%3E")}
+.cp-types .wpcf7-list-item-label{display:flex;align-items:center;gap:12px}
+.cp-form.cu-contact.cu-contact .cp-types .wpcf7-list-item label{padding-left:8px}
+.cp-types .wpcf7-list-item:nth-child(1) .wpcf7-list-item-label{--ic:url(icons/youmind-icon-chair.svg)}
+.cp-types .wpcf7-list-item:nth-child(2) .wpcf7-list-item-label{--ic:url(images/mega-elite-athletics.svg)}
+.cp-types .wpcf7-list-item:nth-child(3) .wpcf7-list-item-label{--ic:url(icons/youmind-icon-again.svg)}
+.cp-types .wpcf7-list-item:nth-child(4) .wpcf7-list-item-label{--ic:url(icons/youmind-icon-home.svg)}
+.cp-types .wpcf7-list-item:nth-child(5) .wpcf7-list-item-label{--ic:url(icons/youmind-icon-bed.svg)}
+.cp-types .wpcf7-list-item:nth-child(6) .wpcf7-list-item-label{--ic:url(icons/youmind-icon-sun.svg)}
+.cp-types .wpcf7-list-item:nth-child(7) .wpcf7-list-item-label{--ic:url(icons/youmind-icon-plus.svg)}
+
+@media(min-width:1024px){.cp-form.cu-contact.cu-contact .cf-copy{position:sticky!important;top:120px!important;align-self:start}.cp-form.cu-contact .cu-photo{flex:none;height:340px}}
+
+@media(max-width:1199px){
+	.cp-copy .sh-heading.sh-heading{font-size:44px!important}
+	.hp-card.cp-card{grid-template-columns:minmax(0,1fr);gap:12px}.cp-tracks li{flex:1;min-width:0}
+	.cp-gets-in{gap:36px;grid-template-columns:minmax(0,340px) minmax(0,1fr)}
+	.cp-form.cu-contact .cf-intro h2{font-size:36px}
+}
+@media(max-width:1023px){
+	.cp-patient .csx-path{grid-template-columns:repeat(2,minmax(0,1fr))}
+	.cp-gets-in{grid-template-columns:minmax(0,1fr)}.cp-gets-in>.csx-photo{height:auto;aspect-ratio:16/9;object-position:50% 34%}
+	.cp-form.cu-contact .cu-photo{flex:none;height:auto;aspect-ratio:16/8}
+}
+@media(max-width:767px){
+	.cp-copy .sh-heading.sh-heading{font-size:34px!important;line-height:1.16!important}
+	.cp-patient .csx-path{grid-template-columns:minmax(0,1fr)}
+	.cp-tracks b{font-size:22px!important}
+	.cp-list li{padding:18px;gap:14px}.cp-list h3{font-size:19px}
+	.cp-record{flex-direction:column;align-items:flex-start;gap:16px;padding:20px 18px}.cp-record p{font-size:16px}
+	.cp-form.cu-contact.cu-contact .cf-container{padding-top:28px}
+	.cp-form.cu-contact .cf-intro h2{font-size:30px}.cp-form.cu-contact .cf-intro>h2+p{margin-top:14px;font-size:16px}
+	.cp-three.cu-about .wpcf7-radio,.cp-types.cu-about .wpcf7-radio{grid-template-columns:minmax(0,1fr)}
+	.cp-form.cu-contact.cu-contact .wpcf7-list-item label{flex-direction:row;align-items:center;padding:8px 14px}
+	.cp-form.cu-contact.cu-contact .cp-types .wpcf7-list-item label{padding-left:8px}
+	.cp-form .cu-sent.cu-sent{flex-direction:column}
+}

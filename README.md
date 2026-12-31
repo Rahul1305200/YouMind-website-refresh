@@ -10,6 +10,7 @@ The pages of the refresh, in the site's own design: its widgets, colors, photos 
 | 209 (replaces 201) | Home | `home/index.html` | `/` |
 | 211 | Hospitality | `hospitality/index.html` | `/hospitality/` |
 | 213 (replaces 198) | Contact | `contact-us/index.html` | `/contact-us/` |
+| 216 | Start a clinic pilot (phase 2) | `clinic-pilot/index.html` | `/clinic-pilot/` |
 
 **The previews are hidden from Google** with a `robots` line in the `<head>`. Do not copy that line to the site, except on `/hotel-pilot/`: that page stays hidden until Keith says so.
 
@@ -122,3 +123,32 @@ The pages of the refresh, in the site's own design: its widgets, colors, photos 
 7. "Customized" is the sound from the room card, "personalized" is only the program from a voice check-in. Do not swap the two words.
 
 **What differs from Keith's files:** the look, with photos and icons. The first question is open, and his labels in capitals are shown in normal case. The words, their order, the figures and the addresses are his.
+
+## Start a clinic pilot: to apply on WordPress
+
+1. Create the page at `/clinic-pilot/`, after Keith's OK. Take everything inside `<main class="csx-page">`, keep that class around it, and load, in this order: `assets/youmind-pages.css`, `hotel-pilot.css`, `contact-us.css`, `clinic-pilot.css`. The widgets are Split Hero, Metrics Block, FAQ and Contact Form.
+2. Upload the pictures and icons from `assets/images/` and change the paths.
+3. Take the title, the description, the canonical address and the four schema blocks from the `<head>`, as they are.
+4. **The form** is a new form in Contact Form 7. Turn off its own `<p>` and `<br>` tags, use the markup of the page, and these fields:
+
+```
+[text* clinic autocomplete:organization]  [text* your-name autocomplete:name]
+[select* role first_as_label "Choose" "Owner" "Medical director" "Clinic manager" "Practitioner" "Nurse or nursing sister" "Social worker" "Head office or franchise" "Other"]
+[email* work-email autocomplete:email]  [text* country autocomplete:country-name]
+[radio type use_label_element "IV" "Longevity" "Recovery" "Rehab and aftercare" "Oncology and infusion" "Wellness and aesthetic" "Other"]
+[radio branches use_label_element "One" "2 to 5" "6 or more"]
+[checkbox* lengths use_label_element "About 20 minutes" "About 40 minutes" "An hour or more"]
+[radio patients use_label_element "Under 20" "20 to 50" "51 to 100" "More than 100"]
+[text go-live]  [turnstile]
+```
+
+5. **"When would you like to go live?"** shows the next three months and then "Later". `assets/clinic-pilot.js` writes them from today's date, so load it on the live page too. Contact Form 7 refuses a month that is not in its own list, so keep `go-live` as a text field there and leave the list on the page as it is.
+6. Nothing is chosen at the start. All fields are needed. `assets/clinic-pilot.js` also draws the two lists with icons over the real `<select>`, so the form itself does not change.
+7. The mail goes to **keith@youmind.org only**, and the address must be a setting in one place. Subject: `Clinic pilot request: [clinic], [country]`. Every field with its label, reply to `[work-email]`. The CRM record is made as in TeamHub 139.
+8. **Do not copy `assets/contact-us-preview.js`.** In this preview the form sends nothing.
+9. "All clinic questions" goes to `/faqs/`. Change it to `/faqs/#clinics` when the Faqs page has its Clinics group.
+10. When this page is live, point "Start a clinic pilot" on Home and on Contact to `/clinic-pilot/`, and add the page to the sitemap.
+
+**Later:** when the clinic sign-up with the online letter is built (TeamHub 216, 31 December), the buttons open that form in place of the one on this page.
+
+**What differs from Keith's files:** the look, with three photos and icons. The label in capitals is shown in normal case and the first question is open. The words, their order and the fields are his. His file has no schema; the four blocks are made as his build sheet asks, with the words of the page.
