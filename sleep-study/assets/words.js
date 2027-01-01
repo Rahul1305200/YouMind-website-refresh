@@ -1,8 +1,8 @@
 // Every word of the demo: [English, Indonesian]. The language comes from <html lang>. make_review.py turns this list into the file for the native reader.
 var WORDS = {
 	// 1. Welcome
-	title: ['Sleep study | Soerojo Hospital and YouMind', 'Penelitian tidur | Rumah Sakit Soerojo dan YouMind'],
-	hospital: ['Soerojo Hospital', 'Rumah Sakit Soerojo'],
+	title: ['Sleep study | Soerojo Hospital and YouMind', 'Penelitian tidur | Soerojo Hospital dan YouMind'],
+	hospital: ['Soerojo Hospital', 'Soerojo Hospital'],
 	welcome: ['Welcome', 'Selamat datang'],
 	study: ['You are taking part in a sleep study.', 'Anda sedang mengikuti penelitian tentang tidur.'],
 	code: ['Enter your study code', 'Masukkan kode penelitian Anda'],
