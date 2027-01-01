@@ -12,6 +12,7 @@ The pages of the refresh, in the site's own design: its widgets, colors, photos 
 | 213 (replaces 198) | Contact | `contact-us/index.html` | `/contact-us/` |
 | 216 | Start a clinic pilot (phase 2) | `clinic-pilot/index.html` | `/clinic-pilot/` |
 | 215 (replaces 202) | Healthcare (phase 2) | `healthcare/index.html` | `/healthcare/` |
+| 222 | Data and safety (phase 2) | `data-and-safety/index.html` | `/data-and-safety/` |
 
 **The previews are hidden from Google** with a `robots` line in the `<head>`. Do not copy that line to the site, except on `/hotel-pilot/`: that page stays hidden until Keith says so.
 
@@ -165,3 +166,13 @@ The pages of the refresh, in the site's own design: its widgets, colors, photos 
 7. "All clinic questions" goes to `/faqs/#clinics`. It opens the top of the Faqs page until that page has its Clinics group (task 223).
 
 **What differs from Keith's file:** the look, with photos and icons. The path "Home / Offerings / Healthcare" at the top is ours: today's page has one and his file does not. The two portraits at the top are the ones of today's page, in place of the two drawings of bars. Labels in capitals are shown in normal case, and the first question is open. The words, their order and the links are his.
+
+## Data and safety: to apply on WordPress
+
+1. Create the page at `/data-and-safety/`. Put it live before or together with Healthcare, which links to it.
+2. Take everything inside `<main class="csx-page">`, keep that class around it, and load `assets/youmind-pages.css`, then `hotel-pilot.css`, `offerings.css` and `data-and-safety.css`, in this order. The heading is the Split Hero widget and the band is the CTA Band widget. The rest is pasted as HTML.
+3. Upload the pictures and icons from `assets/images/` and change the paths.
+4. Take the title, the description, the canonical address and the two schema blocks from the `<head>`, as they are. Do not copy the `robots` line: this page is open to Google. Add it to the sitemap.
+5. **Footer, on every page:** when the page is live, add "Data and safety" above "Privacy Policy". The preview of this page shows it.
+
+**What differs from Keith's file:** the look, with icons and one photo. "Home /" at the top is ours; his label "Data and safety" follows it. The words, their order and the links are his.

@@ -1,0 +1,34 @@
+/* Data and safety: only what this page adds. It also loads hotel-pilot.css and offerings.css. */
+.ds-hero.ds-hero .sh-desc{max-width:760px}
+.csx.ds-facts.ds-facts{padding:44px 0 90px}
+.ds-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.ds-grid article{padding:28px;border-radius:28px;background:#fff;box-shadow:inset 0 0 0 1px var(--ymct-c-grey-100)}
+.ds-grid .csx-ic{width:60px;height:60px;background:linear-gradient(180deg,#dffbf8,#f2fdfc);box-shadow:none}
+.ds-grid .csx-ic img{width:30px!important;height:30px!important}
+.csx .ds-grid h3{margin-top:22px;font:500 24px/1.35 var(--ymct-font);letter-spacing:-.01em;color:var(--ymct-c-ink-black)}
+.ds-grid h3+p{margin-top:8px;font:400 16px/1.6 var(--ymct-font);color:var(--ymct-c-ink-gray)}
+.ds-who>span{display:block}.ds-who>span+span{margin-top:6px}
+.ds-who b{font-weight:500;color:#127a73}
+
+.csx.ds-stop{padding-top:0}
+.ds-copy h2{margin-top:10px}
+.ds-rows{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:32px}
+.ds-rows>div{display:flex;gap:20px;padding:28px;border-radius:24px;background:rgba(255,255,255,.06);box-shadow:inset 0 0 0 1px rgba(255,255,255,.12)}
+.ds-rows p{font:400 17px/1.6 var(--ymct-font);color:var(--ymct-c-ice)}
+.ds-rows .ds-first{background:#fff;box-shadow:none}
+.ds-rows .ds-first p{font-weight:500;color:var(--ymct-c-ink)}
+.ds-rows .ds-first .csx-ic{background:linear-gradient(180deg,#dffbf8,#f2fdfc);box-shadow:none}
+.ds-more a .csx-ic{background:linear-gradient(180deg,#dffbf8,#f2fdfc);box-shadow:none}
+.ds-more a .csx-go{margin-left:auto}
+
+@media(max-width:1199px){.csx.ds-facts.ds-facts{padding-bottom:60px}.ds-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}}
+@media(max-width:1023px){.ds-rows{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:767px){
+	.csx.ds-facts.ds-facts{padding:30px 0 50px}
+	.ds-grid{grid-template-columns:minmax(0,1fr);gap:12px}
+	.ds-grid article{display:grid;grid-template-columns:52px minmax(0,1fr);column-gap:16px;padding:18px;border-radius:24px}
+	.ds-grid .csx-ic{width:52px;height:52px}.ds-grid .csx-ic img{width:26px!important;height:26px!important}
+	.csx .ds-grid h3{align-self:center;margin-top:0;font-size:20px}.ds-grid h3+p{grid-column:1/-1;margin-top:12px}
+	.csx-feature.ds-box.ds-box{padding:26px 14px 14px}.ds-box.ds-box>*{margin-left:0!important;margin-right:0!important}.ds-copy>:is(.csx-tag,h2){margin-left:6px}
+	.ds-rows{margin-top:22px}.ds-rows>div{flex-direction:column;gap:14px;padding:18px;border-radius:18px}.ds-rows p{font-size:16px}
+}
