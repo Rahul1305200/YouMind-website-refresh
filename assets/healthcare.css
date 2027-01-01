@@ -1,0 +1,59 @@
+/* Healthcare: only what this page adds. It also loads hotel-pilot.css, offerings.css, home.css and hospitality.css. */
+.hc-hero .csx-tag{color:#127a73}
+.hc-hero .csx-cta--light i img{transform:rotate(135deg)}
+.sh-art.hc-art.hc-art{display:block;aspect-ratio:auto;height:auto;overflow:visible}
+.hc-two{position:relative;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.hc-state{display:flex;flex-direction:column;padding:10px;border-radius:28px;background:linear-gradient(180deg,#fbe4dd,#fff7f4)}
+.hc-state--settled{background:linear-gradient(180deg,#c9f7f2,#f2fdfc)}
+.hc-state>img{display:block;width:100%!important;height:auto!important;aspect-ratio:1/1.04;object-fit:cover;object-position:50% 0!important;border-radius:20px}
+.hc-state>div{padding:16px 10px 12px}
+.hc-state p{margin:0;font:400 16px/1.5 var(--ymct-font);color:var(--ymct-c-ink)}
+.hc-state .hc-name{margin-bottom:4px;font:500 20px/1.35 var(--ymct-font);letter-spacing:-.01em;color:#9a3a22}
+.hc-state--settled .hc-name{color:#0f6a64}
+.hc-arrow{position:absolute;left:50%;top:36%;display:grid;place-items:center;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;background:#fff;box-shadow:0 10px 28px rgba(2,16,25,.22)}
+.hc-arrow img{width:22px!important;height:22px!important;transform:rotate(45deg)}
+.hc-same{display:flex;align-items:center;justify-content:space-between;gap:20px;margin-top:12px;padding:20px 24px;border-radius:24px;background:var(--ymct-c-brand-navy)}
+.hc-same p{margin:0;font:500 18px/1.45 var(--ymct-font);color:#fff}
+.hc-same span{flex:none;font:400 15px/1.5 var(--ymct-font);color:var(--ymct-c-brand-glow)}
+
+/* The clinic types: a row with a tick; a row with an arrow is a link */
+.hc-types.hc-types{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 10px;margin:-8px 0 8px}
+.hc-types :is(a,span):not(a *){display:flex;align-items:center;gap:10px;height:100%;min-height:48px;padding:8px 12px;border-radius:14px;font:500 15.5px/1.35 var(--ymct-font);color:var(--ymct-c-ink)!important;text-decoration:none!important}
+.hc-types>li>span::before,.hc-types>li>a::before{content:"";flex:none;width:18px;height:18px;background:url(images/check.svg) center/contain no-repeat}
+.hc-types a,.hc-dental a{background:#fff;box-shadow:inset 0 0 0 1px var(--ymct-c-grey-100);transition:box-shadow .2s}
+.hc-types a:hover,.hc-dental a:hover{box-shadow:inset 0 0 0 1px var(--ymct-c-brand)}
+:is(.hc-types,.hc-dental) a img{flex:none;width:14px!important;height:14px!important;margin-left:auto}
+.hm-way .hc-dental.hc-dental{margin:0 0 26px}
+.hc-dental a{display:flex;align-items:center;gap:10px;min-height:48px;padding:8px 12px 8px 16px;border-radius:14px;font:500 15.5px/1.35 var(--ymct-font);color:#127a73!important;text-decoration:none!important}
+.hm-way--dark .hc-types.hc-types{margin-bottom:26px}
+.hm-way--dark .hc-types :is(a,span):not(a *){color:#fff!important}
+.hm-way--dark .hc-types a{background:rgba(255,255,255,.08);box-shadow:inset 0 0 0 1px rgba(255,255,255,.2)}
+.hm-way--dark .hc-types a:hover{box-shadow:inset 0 0 0 1px var(--ymct-c-brand-glow)}
+.hm-way--dark :is(.hc-types>li>span,.hc-types>li>a)::before,.hm-way--dark .hc-types a img{filter:brightness(0) invert(1)}
+.hc-ways .hm-way-photo,.hc-ways .hm-way--dark .hm-way-photo{object-position:50% 24%}
+
+.hc-moments .hm-start{background:#fff;box-shadow:inset 0 0 0 1px var(--ymct-c-grey-100)}
+.hc-moments .hm-start>.csx-ic{background:linear-gradient(180deg,#dffbf8,#f2fdfc)}
+.csx .hc-moments .hm-start h3{margin-top:14px}
+.hc-moments .hc-during{object-position:50% 22%}.hc-moments .hc-between{object-position:60% 50%}
+
+.hc-evidence .hm-figures.hm-figures{grid-template-columns:repeat(3,minmax(0,1fr))}
+.hc-evidence .hm-figures .hm-figure{word-spacing:.1em}
+.hc-safe{display:flex;align-items:center;gap:24px;margin-top:20px;padding:22px 26px;border-radius:28px;background:linear-gradient(90deg,#d9fbf8 0%,#f5fdfc 100%)}
+.hc-safe p{flex:1;font:400 18px/1.55 var(--ymct-font);color:var(--ymct-c-ink)}
+.hc-safe .csx-cta{flex:none;background:#fff}
+
+@media(max-width:1199px){.hc-types.hc-types{grid-template-columns:minmax(0,1fr)}.hc-same{padding:16px 18px}.hc-same p{font-size:16px}}
+@media(max-width:1023px){.hc-evidence .hm-figures.hm-figures{grid-template-columns:minmax(0,1fr)}.hc-types.hc-types{grid-template-columns:repeat(2,minmax(0,1fr))}.hc-state>img{aspect-ratio:4/3.6}.hc-safe{flex-wrap:wrap}.hc-safe p{flex:1 1 70%}}
+@media(max-width:767px){
+	.hc-two{gap:8px}.hc-state{padding:6px;border-radius:22px}.hc-state>img{aspect-ratio:3/3.5;border-radius:17px}.hc-state>div{padding:12px 8px 10px}.hc-state .hc-name{font-size:17px}.hc-state p{font-size:15px;line-height:1.45}
+	.hc-arrow{width:46px;height:46px;margin:-23px 0 0 -23px;top:34%}.hc-arrow img{width:17px!important;height:17px!important}
+	.hc-same{margin-top:8px;border-radius:20px;gap:14px}
+	.hc-types.hc-types{grid-template-columns:minmax(0,1fr);gap:4px}
+	.hc-safe{flex-direction:column;align-items:flex-start;gap:16px;padding:20px 18px;border-radius:24px}.hc-safe p{flex:none;font-size:16px}
+}
+@media(min-width:1200px){.hc-ways .hm-way--dark .hm-steps{grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.4fr)}}
+@media(min-width:1200px) and (max-width:1339px){.hc-ways .hm-steps{gap:8px}.hc-ways .hm-steps li{gap:8px;padding:8px;font-size:16px}}
+@media(min-width:1200px){.hc-hero .sh-heading.sh-heading{font-size:60px!important;line-height:1.1!important}}
+/* A low window: the buttons stay in the first view */
+@media(min-width:1024px) and (max-height:660px){.hc-hero.hc-hero .sh-row{align-items:start!important}.hc-hero .sh-heading.sh-heading{font-size:50px!important}}

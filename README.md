@@ -11,6 +11,7 @@ The pages of the refresh, in the site's own design: its widgets, colors, photos 
 | 211 | Hospitality | `hospitality/index.html` | `/hospitality/` |
 | 213 (replaces 198) | Contact | `contact-us/index.html` | `/contact-us/` |
 | 216 | Start a clinic pilot (phase 2) | `clinic-pilot/index.html` | `/clinic-pilot/` |
+| 215 (replaces 202) | Healthcare (phase 2) | `healthcare/index.html` | `/healthcare/` |
 
 **The previews are hidden from Google** with a `robots` line in the `<head>`. Do not copy that line to the site, except on `/hotel-pilot/`: that page stays hidden until Keith says so.
 
@@ -152,3 +153,15 @@ The pages of the refresh, in the site's own design: its widgets, colors, photos 
 **Later:** when the clinic sign-up with the online letter is built (TeamHub 216, 31 December), the buttons open that form in place of the one on this page.
 
 **What differs from Keith's files:** the look, with three photos and icons. The label in capitals is shown in normal case and the first question is open. The words, their order and the fields are his. His file has no schema; the four blocks are made as his build sheet asks, with the words of the page.
+
+## Healthcare: to apply on WordPress
+
+1. This replaces what is on `/healthcare/` today. Keep the address. **Keep a copy of the old page:** Keith says an old section may only go when the page it moves to is live (the six data and safety cards go to `/data-and-safety/`, task 222).
+2. Take everything inside `<main class="csx-page">`, keep that class around it, and load `assets/youmind-pages.css`, then `hotel-pilot.css`, `offerings.css`, `home.css`, `hospitality.css` and `healthcare.css`, in this order.
+3. Where the site has the widget, use it: Split Hero, FAQ and CTA Band. A comment in the HTML names each one. The other parts are pasted as HTML.
+4. Upload the pictures and icons from `assets/images/` and change the paths.
+5. Take the title, the description, the canonical address and the four schema blocks from the `<head>`, as they are. Do not copy the `robots` line: this page stays in Google.
+6. Two addresses must be live first: `/clinic-pilot/` (task 216) and `/data-and-safety/` (task 222).
+7. "All clinic questions" goes to `/faqs/#clinics`. It opens the top of the Faqs page until that page has its Clinics group (task 223).
+
+**What differs from Keith's file:** the look, with photos and icons. The path "Home / Offerings / Healthcare" at the top is ours: today's page has one and his file does not. The two portraits at the top are the ones of today's page, in place of the two drawings of bars. Labels in capitals are shown in normal case, and the first question is open. The words, their order and the links are his.
