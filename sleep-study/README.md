@@ -6,8 +6,9 @@ Put this whole folder online as it is. No build step.
 
 **Still to fill in, all at the top of `assets/app.js`:**
 
-1. `AUDIO` and `PREVIEW`: put the sleep track in `assets/sleep.mp3` and set `PREVIEW` to `false`.
-2. `PHONE`: the phone number of the clinic.
+1. `PHONE`: the phone number of the clinic.
+
+**The sound:** `assets/sleep.mp3`, 50 minutes. Take it down when Keith says the demo is over.
 
 Keep the `robots` line in `index.html`, also on the live page, and do not link the page from the website.
 

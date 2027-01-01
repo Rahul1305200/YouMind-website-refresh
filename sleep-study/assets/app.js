@@ -1,8 +1,8 @@
 // Sleep study demo for Soerojo Hospital (TeamHub 230). It shows the flow only: nothing is saved and nothing is sent.
 (function () {
 	'use strict';
-	var AUDIO = 'assets/sleep.mp3';              // the YouMind sleep track that Yassine confirms goes here
-	var PREVIEW = true;                          // true: a silent clock runs. Set to false when the file is in place
+	var AUDIO = 'assets/sleep.mp3';              // Yassine's sleep track of 1 January, 50 minutes (a 192 kbps copy of the file in source)
+	var PREVIEW = false;                         // true: a silent clock runs, for when there is no file
 	var PHONE = '[clinic phone number]';         // the number of the clinic, from the study team
 
 	// YouMind's standard questions on sleep, stress and energy, version 1, start round (Keith, TeamHub 174 and 230). Exactly as written.
