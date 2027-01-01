@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Sleep study | Soerojo Hospital and YouMind</title>
+<!-- Keep this line on the live page too: the demo stays out of search engines (task 230) -->
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#eafaf8">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<!-- One evening in Magelang: the mountains, the sun and the mist behind every screen. Only a picture -->
+<div class="world" id="world" aria-hidden="true">
+	<div class="sky"><i class="s-dusk"></i><i class="s-late"></i><i class="s-night"></i><i class="s-dawn"></i><svg id="stars"></svg></div>
+	<div class="land" id="land"><i class="sun"></i><svg id="hills" viewBox="0 0 3000 420"></svg><i class="mist"></i><i class="mist m2"></i><i class="ground"></i></div>
+</div>
+<div class="app" id="app">
+	<header class="top">
+		<button type="button" class="back" id="back" aria-label="Back" hidden><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.5 4 6.5 10l6 6"/></svg></button>
+		<div class="bar" id="progress" role="progressbar" aria-label="Your progress" aria-valuemin="0" aria-valuemax="100" hidden><i></i></div>
+		<p class="count" id="count"></p>
+	</header>
+	<main id="screen" tabindex="-1"></main>
+	<!-- Put the number of the clinic in app.js -->
+	<footer class="help" id="help"></footer>
+</div>
+<noscript>Please switch on JavaScript to see this demo.</noscript>
+<script src="../assets/words.js"></script>
+<script src="../assets/scene.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

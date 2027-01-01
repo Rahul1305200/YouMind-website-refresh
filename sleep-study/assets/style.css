@@ -95,7 +95,7 @@ fieldset{border:0;min-width:0}legend{padding:0}
 
 /* 7. The next morning */
 #now>div{animation:come .45s cubic-bezier(.22,1,.36,1) backwards}[data-step=diary] h1{font-size:clamp(28px,7.8vw,34px)}
-.tiles{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:26px}.tiles span{white-space:nowrap;font-size:clamp(18px,5.9vw,23px)}.tiles label:has(~label :checked) span{background:#fff;box-shadow:inset 0 0 0 1.5px var(--line)}
+.tiles{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:26px}.tiles span{white-space:nowrap;font-size:clamp(18px,5.9vw,23px)}:lang(id) .tiles span{font-size:clamp(16px,4.9vw,20px)}.tiles label:has(~label :checked) span{background:#fff;box-shadow:inset 0 0 0 1.5px var(--line)}
 .dial{display:block;margin-top:22px;text-align:center;font-weight:500;font-size:72px;line-height:1.1;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
 .ruler{position:relative;margin-top:16px}.ruler::after{content:"";position:absolute;left:50%;top:0;width:4px;height:44px;margin-left:-2px;border-radius:4px;background:#127a73;pointer-events:none}
 .strip{overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scrollbar-width:none;cursor:grab;border-radius:14px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 18%,#000 82%,transparent);mask-image:linear-gradient(90deg,transparent,#000 18%,#000 82%,transparent);user-select:none;-webkit-user-select:none}.strip::-webkit-scrollbar{display:none}.strip.drag{cursor:grabbing;scroll-snap-type:none}

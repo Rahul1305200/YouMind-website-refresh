@@ -4,11 +4,9 @@ A demo for the hospital visit: what a study participant sees on their phone. No 
 
 Put this whole folder online as it is. No build step.
 
-**Still to fill in, all at the top of `assets/app.js`:**
+**Two languages:** `index.html` is Indonesian and the QR code opens it. `en/` is English. Every word is in `assets/words.js`. The clinic phone number stays a placeholder (`phone`).
 
-1. `PHONE`: the phone number of the clinic.
-
-**The sound:** `assets/sleep.mp3`, 50 minutes. Take it down when Keith says the demo is over.
+**The sound:** `assets/sleep.mp3`, 50 minutes. Take the page and the sound down on Friday 15 January 2027, unless Keith writes before that.
 
 **The picture** (`assets/scene.js`) is one evening in the mountains. It shows the time of day and never reacts to an answer. The rings follow `assets/level.txt`, the loudness of this track: make it again if the track changes.
 

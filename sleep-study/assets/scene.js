@@ -32,7 +32,7 @@ var Scene = (function () {
 	// The rings around the moon. They follow the loudness of the real track, measured four times a second (level.txt).
 	// The sound itself is not touched, so it goes on when the phone is locked
 	var C = '0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz', env = '', raf = 0, N = 9, phase = 0, last = 0, now = null, shown = 0;
-	fetch('assets/level.txt').then(function (r) { return r.ok ? r.text() : ''; }).then(function (t) { env = t; }).catch(function () {});
+	fetch(ROOT + 'assets/level.txt').then(function (r) { return r.ok ? r.text() : ''; }).then(function (t) { env = t; }).catch(function () {});
 	function loud(t) { if (!env) return 0.5; var i = Math.max(0, t * 4), a = Math.floor(i), v = function (k) { return C.indexOf(env[Math.min(env.length - 1, k)]) / 61; }; return v(a) + (v(a + 1) - v(a)) * (i - a); }
 	function draw(ms) {
 		raf = 0; var c = $('rings'); if (!c) return; var dt = Math.min(0.1, (ms - (last || ms)) / 1000); last = ms; shown += ((now ? 1 : 0) - shown) * Math.min(1, dt * 1.6);
