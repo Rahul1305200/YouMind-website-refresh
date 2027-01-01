@@ -10,6 +10,8 @@ Put this whole folder online as it is. No build step.
 
 **The sound:** `assets/sleep.mp3`, 50 minutes. Take it down when Keith says the demo is over.
 
+**The picture** (`assets/scene.js`) is one evening in the mountains. It shows the time of day and never reacts to an answer. The rings follow `assets/level.txt`, the loudness of this track: make it again if the track changes.
+
 Keep the `robots` line in `index.html`, also on the live page, and do not link the page from the website.
 
 The 10 questions are YouMind's standard questions, version 1, start round, word for word from TeamHub 174 (Keith, 1 January: not the ISI).
