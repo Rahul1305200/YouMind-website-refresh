@@ -13,19 +13,32 @@
 		go: '<svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h12M10 4l5 5-5 5"/></svg>'
 	};
 
-	// The sessions and which practice each one carries: Keith's prototype of 30 Dec, page 9 of the plan. Yassine corrects this table.
+	// The sessions and which practice each one carries. Which practice goes with which session is our example: the list is settled on the call of 4 January.
 	var SESS = [
-		{ id: 'quiet', name: 'Quiet Room', min: 40, line: 'Settling the nervous system', how: 'lying down', prac: 'exhale' },
-		{ id: 'shore', name: 'Far Shore', min: 51, line: 'Easing into deeper rest', how: 'for bedtime', prac: 'pulse', sleep: true },
-		{ id: 'sky', name: 'Open Sky', min: 35, line: 'When the mind feels overloaded', how: 'when your head is full', prac: 'reset' },
+		{ id: 'quiet', name: 'Quiet Room', min: 40, line: 'Settling the nervous system', how: 'lying down', prac: 'heart' },
+		{ id: 'shore', name: 'Far Shore', min: 51, line: 'Easing into deeper rest', how: 'for bedtime', prac: 'slow', sleep: true },
+		{ id: 'sky', name: 'Open Sky', min: 35, line: 'When the mind feels overloaded', how: 'when your head is full', prac: 'shuffle' },
 		{ id: 'inter', name: 'Interlude', min: 15, line: 'A 15-minute break in the day', how: 'any time' },
-		{ id: 'day', name: 'Daybreak', min: 31, line: 'When emotions run high', how: 'sitting or lying down', prac: 'exhale' },
+		{ id: 'day', name: 'Daybreak', min: 31, line: 'When emotions run high', how: 'sitting or lying down', prac: 'heart' },
 		{ id: 'refuel', name: 'Refuel', min: 61, line: 'Recovery after effort', how: 'lying down' }
 	];
+	// Three kinds of practice behind one button. Words and timing are from Yassine's working page, listed by Keith on 1 January.
+	// A practice is a list of steps: words, a line under them, seconds, and how full the picture is at the start and at the end.
+	var KIND = {
+		breath: '<path d="M12.8 19.6A2 2 0 1 0 14 16H2M17.5 8a2.5 2.5 0 1 1 2 4H2M9.8 4.4A2 2 0 1 1 11 8H2"/>',
+		hand: '<path d="M18 11V6a2 2 0 0 0-4 0M14 10V4a2 2 0 0 0-4 0v2M10 10.5V6a2 2 0 0 0-4 0v8M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15"/>',
+		mind: '<path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/>'
+	}, kindIcon = function (k) { return '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + KIND[k] + '</svg>'; };
+	function breaths(outs, out, count) { return [].concat.apply([], outs.map(function (o, i) { var s = count ? 'Breath ' + (i + 1) + ' of ' + outs.length : ''; return [['Breathe in', s, 4, 0, 1], [out, s, o, 1, 0]]; })); }
+	var THINGS = ['a blue umbrella', 'a loaf of bread', 'a lighthouse', 'a cat on a wall', 'a wooden spoon', 'a red kite', 'a snowy pine', 'a bicycle bell', 'a bowl of rice', 'a paper boat'];
+	var CARE = 'Breathe gently. If you feel light-headed, breathe normally for a while.';
 	var PRAC = {
-		exhale: { name: 'Long exhale', min: 1, tag: 'For calm', lead: 'Breathe in for 4 and out for 6, with the circle.', care: 'Stay comfortable and sit or lie down. If you feel light-headed, breathe normally for a while.' },
-		pulse: { name: 'Slow pulse', min: 3, tag: 'For sleep', lead: 'Lie down and breathe with the pulse. It starts at your pace and slows down. Your sleep session starts when it ends.', care: 'Breathe gently, through your nose if you can. If you feel light-headed, breathe normally for a while.' },
-		reset: { name: 'Reset', min: 2, tag: 'For a busy mind', lead: 'Give your mind’s eye one small thing to do. Turn the shape in your head and tap the one that matches. There is no score.', care: 'For everyday loops and a busy head. It does not replace care from a professional.' }
+		slow: { kind: 'breath', name: 'Slow breath', min: '2 min', lead: 'Lying down. The circle grows as you breathe in for 4 and shrinks as you breathe out, starting at 6 and easing to 8.', care: CARE,
+			steps: [['Lie down and get comfortable', 'Let the phone rest beside you.', 6, 0, 0]].concat(breaths([6, 6, 7, 7, 8, 8, 8, 8], 'And slowly out', true), [['Stay heavy and still', '', 6, 0, 0]]) },
+		heart: { kind: 'hand', name: 'Hand on heart and belly', short: 'Hand on heart', min: '1¼ min', lead: 'One hand on the heart, the other on the belly. Feel the warmth for a few seconds, then breathe slowly, in 4, out 6.', care: CARE,
+			steps: [['One hand on your heart', 'The other hand on your belly.', 5, 0, 0], ['Feel the warmth of your hands', 'Let the touch be kind.', 10, 0, 0.5]].concat(breaths([6, 6, 6, 6, 6], 'Breathe out'), [['You are safe here', '', 4, 0, 0.5]]) },
+		shuffle: { kind: 'mind', name: 'The shuffle', min: '1½ min', lead: 'Simple, unrelated things appear one by one, every 8 seconds. Picture each one, then let it go.', care: '',
+			steps: [['Lie down and close your eyes', 'No story, just the picture.', 6, 0, 0]].concat(THINGS.map(function (t, i) { return [t, 'Picture it… then let it go', 8, i, i]; }), [['Keep drifting', '', 6, 9, 9]]) }
 	};
 
 	var STEPS = [
@@ -33,8 +46,8 @@
 			r: ['The email address is checked as they type.', 'One last question: “When will you have your first session?”', 'The email “Your profile is ready” goes out as soon as the profile is published.', 'Its button signs the person in. No password.', 'Not clicked by 19:00 their time? One more email the same evening.'], s: 'Check-in and email are live today. New: the address check and the signed button in stage 1, the question in stage 2.', n: 'Keith: the consent line and the words of the same-evening email.' },
 		{ t: 'First open', d: 'Day 1', v: 'home', h: 'One tap, and the player is there', p: 'The email opens this screen. No password, nothing to look for.',
 			r: ['The person picks the session. A tap on one loads it into the player.', 'Three short guides at most, chosen from the person’s own sounds.', 'Then “How to make the most of YouMind”.', 'Profile and Dashboard still ask for the password, once per device.'], s: 'New, after Yassine’s screen of 29 December. Stage 2, The loop.', n: 'Yassine: one line under each session, and the new short guides.' },
-		{ t: 'A practice in the player', d: 'Day 1', v: 'practice', h: 'A short practice, right beside play', p: 'One minute of breathing before the sound. Tap it on the phone.',
-			r: ['The button shows only on a session that carries a practice. Try Interlude: it has none.', 'Far Shore is a sleep session: after its practice the sound starts by itself.', 'The practice is recorded on its own. It never counts as a session.'], s: 'New. Stage 3, Practices.', n: 'Yassine: which practices, how long each one runs, and what triggers it. The table here is Keith’s proposal.' },
+		{ t: 'A practice in the player', d: 'Day 1', v: 'practice', h: 'One button, three kinds of practice', p: 'The sound decides which one it opens.', kinds: true,
+			r: ['The same button for every kind. Only the icon, the name and the length change.', 'It opens over the player and closes back to it.', 'The profile decides whether a person gets practices. The sound decides which one.', 'After a practice the person presses play on the sound themselves, as on Yassine’s page.', 'Interlude has no practice here, so no button shows.', 'The practice is recorded on its own. It never counts as a session.'], s: 'New. Stage 3, Practices. Every practice is a list of timed steps, so a new one of the same kind is words and timing.', n: 'The final list, from the call. Which practice goes with which session is our example.' },
 		{ t: 'After each session', d: 'Day 1 on', v: 'feel', h: 'One tap to say how it felt', p: 'Then they pick the time of the next session.',
 			r: ['“How do you feel now?” Five answers, one tap.', 'A message that fits the answer, with the count towards 10.', 'The next session, set with one more tap.', 'A session counts once half of the track has played.', 'After a sleep session: no question at night. It asks “How did you sleep?” at the next open.'], s: 'New. Stage 2, The loop.', n: 'Yassine: a message for each answer, the answers for sleep, and the hours behind “Tonight” and “Tomorrow morning”.' },
 		{ t: 'Back in one tap', d: 'Day 2 on', v: 'lock', h: 'At 9 at night, a reminder', p: 'One tap on it, and their session is open.',
@@ -60,7 +73,7 @@
 		return '<section class="pl" aria-label="Player"><h2>' + c.name + '</h2><div class="sub">' + c.min + ' min · ' + c.how + '</div>'
 			+ '<div class="ctl"><button type="button" class="play" data-go="toggle" aria-label="' + (S.play ? 'Pause' : 'Play') + '">' + (S.play ? I.pause : I.play) + '</button>'
 			+ (on ? '<div class="skip"><button type="button" data-go="back10">−10</button><button type="button" data-go="fwd10">+10</button></div>'
-				: p ? '<button type="button" class="prac' + (view === 'practice' ? ' is-hint' : '') + '" data-go="intro"><i></i><span><b>' + p.name + '</b><small>' + p.min + ' min first</small></span></button>' : '')
+				: p ? '<button type="button" class="prac' + (view === 'practice' ? ' is-hint' : '') + '" data-go="intro"><i>' + kindIcon(p.kind) + '</i><span><b>' + (p.short || p.name) + '</b><small>' + p.min + ' first</small></span></button>' : '')
 			+ '</div><div class="bar"><i id="fill" style="width:' + S.pos / c.min * 100 + '%"></i></div><div class="time"><span id="pos">' + clock(S.pos) + '</span><span>' + c.min + ':00</span></div>'
 			+ (on ? btn('end', 'end', 'End session') : '') + '</section>';
 	}
@@ -77,6 +90,10 @@
 	var todo = function (t) { return '<p class="todo">' + t + '</p>'; };
 	var ten = function () { var o = ''; for (var i = 0; i < 10; i++) o += '<i' + (i < S.count ? ' class="on"' : '') + '></i>'; return '<div class="ten" aria-hidden="true">' + o + '</div><p>' + S.count + ' of 10 sessions</p>'; };
 	function mail(h, body, cta, go) { return '<div class="scr mail">' + LOGO + '<div class="in"><h2>' + h + '</h2>' + body + (cta ? btn('big', go, cta) : '') + '<small>Unsubscribe</small></div></div>'; }
+	// The picture for a hand practice: one hand on the heart, one on the belly
+	var hand = function (x, y, r) { return '<g transform="translate(' + x + ' ' + y + ') rotate(' + r + ')"><rect x="-20" y="-13" width="42" height="26" rx="13" fill="#d3fff5"/><path d="M4-5h13M4 1h14M4 7h11" stroke="#5fbfae" stroke-width="2" stroke-linecap="round"/><path d="M-8-10c2-9 9-11 13-9" stroke="#d3fff5" stroke-width="8" stroke-linecap="round"/></g>'; };
+	var arm = function (d) { return '<path d="' + d + '" stroke="#155c56" stroke-width="31" stroke-linecap="round" stroke-linejoin="round"/><path d="' + d + '" stroke="#3c9a8d" stroke-width="25" stroke-linecap="round" stroke-linejoin="round"/>'; };
+	var BODY = '<svg class="body" viewBox="0 0 220 220" fill="none"><defs><radialGradient id="warmth"><stop stop-color="#eafffa"/><stop offset=".45" stop-color="#7ff0d8" stop-opacity=".75"/><stop offset="1" stop-color="#7ff0d8" stop-opacity="0"/></radialGradient></defs><path d="M28 232c-4-52-2-90 14-110 12-15 36-22 54-26 8 9 20 9 28 0 18 4 42 11 54 26 16 20 18 58 14 110z" fill="#2b8279"/><path d="M97 68h26v26a13 11 0 0 1-26 0z" fill="#3c9a8d"/><circle cx="110" cy="50" r="27" fill="#3c9a8d" stroke="#1c6a62" stroke-width="3"/><circle class="warm" cx="127" cy="130" r="46" fill="url(#warmth)"/><circle class="warm" cx="108" cy="186" r="46" fill="url(#warmth)"/>' + arm('M48 130c-8 18-14 38-12 56 18 5 36 5 52 2') + arm('M172 130c8 14 14 28 13 42-14-4-28-16-40-30') + hand(106, 186, -4) + hand(128, 130, 214) + '</svg>';
 	var shut = '<button type="button" class="x" data-go="shut" aria-label="Close">×</button>';
 	function note(go, h, t) { return '<button type="button" class="ntf" data-go="' + go + '"><i><img src="assets/youmind-logo-1.webp" alt=""></i><span><b>' + h + '</b><span>' + t + '</span></span></button>'; }
 	function wave() { var o = ''; [30, 60, 90, 50, 75, 100, 65, 40, 85, 55, 95, 70, 35, 60, 45, 25].forEach(function (h) { o += '<i style="--h:' + h + '%"></i>'; }); return '<span aria-hidden="true">' + o + '</span>'; }
@@ -86,9 +103,12 @@
 		ready: function () { return mail('Congratulations, Jack. Your profile has been created.', '<p>Take a few minutes with it, at your own pace.</p>', 'View my profile', 'open'); },
 		home: function () { return home(); },
 		practice: function () { return home(); },
-		intro: function () { var p = PRAC[S.cur.prac]; return '<div class="dark">' + shut + '<div class="mid"><h2>' + p.name + '</h2><p>' + p.lead + '</p><small>' + p.care + '</small></div>' + btn('big', 'begin', 'Begin · ' + p.min + ' min') + '</div>'; },
-		run: function () { var p = PRAC[S.cur.prac]; if (S.cur.prac === 'reset') return '<div class="dark">' + shut + '<div class="mid"><h2>Turning shapes</h2><p>They play here, as in Keith’s prototype.</p></div>' + btn('big', 'pdone', 'Finish') + '</div>'; return '<div class="dark">' + shut + '<div class="mid"><div class="orb" id="orb"></div><div class="cue" id="cue">Breathe in</div><div class="left" id="left">' + p.min + ':00</div></div>' + btn('txt', 'pdone', 'End now') + '</div>'; },
-		pdone: function () { return '<div class="dark">' + shut + '<div class="mid"><h2>Done.</h2></div>' + btn('big', 'start', 'Start ' + S.cur.name) + btn('txt', 'shut', 'Not now') + '</div>'; },
+		intro: function () { var p = PRAC[S.cur.prac]; return '<div class="dark">' + shut + '<div class="mid"><h2>' + p.name + '</h2><p>' + p.lead + '</p>' + (p.care ? '<small>' + p.care + '</small>' : '') + '</div>' + btn('big', 'begin', 'Begin · ' + p.min) + '</div>'; },
+		run: function () {
+			var k = PRAC[S.cur.prac].kind, pic = k === 'breath' ? '<div class="orb" id="orb"></div>' : k === 'hand' ? BODY : '<div class="dots">' + THINGS.map(function () { return '<i></i>'; }).join('') + '</div>';
+			return '<div class="dark">' + shut + '<div class="mid run is-' + k + '"><div class="pic" aria-hidden="true">' + pic + '</div><div class="cue" id="cue"></div><p class="under" id="under"></p><div class="left" id="left"></div></div>' + btn('txt', 'pdone', 'End now') + '</div>';
+		},
+		pdone: function () { return '<div class="dark">' + shut + '<div class="mid"><h2>Done.</h2><p>Now press play on your sound.</p></div>' + btn('big', 'start', 'Start ' + S.cur.name) + btn('txt', 'shut', 'Not now') + '</div>'; },
 		feel: function () { return home('<h2>How do you feel now?</h2>' + opts(['Much calmer', 'A little calmer', 'Same', 'A little more tense', 'Much more tense'], 'felt')); },
 		slept: function () { return home('<h2>How did you sleep?</h2>' + todo('Yassine writes the answers.') + btn('big', 'felt', 'Go on', ' data-t="sleep"')); },
 		msg: function () { return home((/calmer/.test(S.feel) && S.count === 1 && S.counted ? '<h2>Calmer after your first session.</h2>' : '<h2>Thank you.</h2>' + todo('Yassine writes a message for this answer.')) + ten() + btn('big', 'next', 'Done')); },
@@ -109,12 +129,18 @@
 	var STEP_OF = { checkin: 0, ready: 0, home: 1, practice: 2, intro: 2, run: 2, pdone: 2, feel: 3, slept: 3, msg: 3, next: 3, saved: 3, morning: 3, lock: 4, remind: 4, five: 5, q1: 6, q2: 6, q3: 6, silence: 6, ten: 7, again: 7, change: 7 };
 
 	var step = 0;
+	// Step 3: one tap per kind, so nobody has to look for it in the list
+	function kinds() {
+		$('kinds').hidden = !STEPS[step].kinds; if ($('kinds').hidden) return;
+		$('kinds').innerHTML = [['breath', 'Breathing', 'shore'], ['hand', 'Hand', 'quiet'], ['mind', 'Mind', 'sky']].map(function (k) { var p = PRAC[S.cur.prac]; return '<button type="button" data-go="pick" data-id="' + k[2] + '" aria-pressed="' + !!(p && p.kind === k[0]) + '">' + kindIcon(k[0]) + k[1] + '</button>'; }).join('');
+	}
 	function live(t) { $('live').textContent = t || ''; }
 	function show(v, keepStep) {
 		view = v; clearInterval(timer);
 		if (!keepStep) setStep(STEP_OF[v]);
 		$('phone').innerHTML = V[v]();
-		if (v === 'run' && S.cur.prac !== 'reset') breathe();
+		if (v === 'run') guide();
+		kinds();
 		if (S.play) run();
 	}
 	function setStep(n) {
@@ -153,15 +179,19 @@
 		live(half ? 'Counted: ' + S.count + ' of 10.' : 'Less than half was played. It is recorded, and the count stays at ' + S.count + '.');
 		S.sleep = !!S.cur.sleep; show(S.sleep ? 'morning' : 'feel');
 	}
-	// In 4, out 6. The slow pulse and the reset show the same moment here; their full versions are in Keith's prototype
-	function breathe() {
-		var t0 = Date.now(), total = PRAC[S.cur.prac].min * 60, o = $('orb'), still = matchMedia('(prefers-reduced-motion:reduce)').matches;
-		timer = setInterval(function () {
-			var t = (Date.now() - t0) / 1000, k = t % 10, up = k < 4, a = up ? k / 4 : 1 - (k - 4) / 6; a = 0.5 - 0.5 * Math.cos(Math.PI * a);
-			if (!still) o.style.transform = 'scale(' + (0.72 + 0.42 * a) + ')';
-			$('cue').textContent = up ? 'Breathe in' : 'Breathe out'; var l = Math.max(0, Math.ceil(total - t)); $('left').textContent = Math.floor(l / 60) + ':' + two(l % 60) + ' left';
-			if (t >= total) A.pdone();
-		}, 60);
+	// One guide runs every practice: it goes through the steps, and the picture follows
+	function guide() {
+		var P = PRAC[S.cur.prac], t0 = Date.now(), total = P.steps.reduce(function (n, s) { return n + s[2]; }, 0), now = -1, still = matchMedia('(prefers-reduced-motion:reduce)').matches;
+		function tickOn() {
+			var t = (Date.now() - t0) / 1000, i = 0, at = t; if (t >= total) { A.pdone(); return; }
+			while (at >= P.steps[i][2]) { at -= P.steps[i][2]; i++; }
+			var s = P.steps[i], a = 0.5 - 0.5 * Math.cos(Math.PI * at / s[2]); a = s[3] + (s[4] - s[3]) * a;
+			if (i !== now) { now = i; var c = $('cue'); c.textContent = s[0]; $('under').textContent = s[1]; if (P.kind === 'mind') { c.classList.remove('is-new'); void c.offsetWidth; c.classList.add('is-new'); document.querySelectorAll('.dots i').forEach(function (d, n) { d.classList.toggle('on', i > 0 && n <= s[3]); }); } }
+			if (P.kind === 'breath' && !still) $('orb').style.transform = 'scale(' + (0.72 + 0.42 * a) + ')';
+			if (P.kind === 'hand') document.querySelectorAll('.warm').forEach(function (w) { w.style.opacity = 0.25 + 0.75 * a; if (!still) w.style.transform = 'scale(' + (0.7 + 0.5 * a) + ')'; });
+			var l = Math.max(0, Math.ceil(total - t)); $('left').textContent = Math.floor(l / 60) + ':' + two(l % 60) + ' left';
+		}
+		tickOn(); timer = setInterval(tickOn, 60);
 	}
 	var stop = function () { S.play = false; S.pos = 0; };
 	var A = {
@@ -172,7 +202,7 @@
 		pick: function (b) { stop(); S.cur = SESS.filter(function (s) { return s.id === b.dataset.id; })[0]; live(S.cur.prac ? 'Loaded. This one carries a practice: ' + PRAC[S.cur.prac].name + '.' : 'Loaded. This one has no practice, so no button shows.'); show(step === 2 ? 'practice' : step === 7 ? 'ten' : 'home', step === 7); },
 		intro: function () { S.play = false; live(''); show('intro'); }, begin: function () { show('run'); },
 		shut: function () { live('Back in the player.'); show('practice'); },
-		pdone: function () { if (S.cur.sleep) { S.pos = 0; live(S.cur.name + ' starts by itself. The practice is recorded, not counted.'); S.play = true; S.pos = 0.5; show('home', true); } else { live('The practice is recorded. It does not count as a session.'); show('pdone'); } },
+		pdone: function () { live('The practice is recorded. It does not count as a session.'); show('pdone'); },
 		start: function () { S.pos = 0; start(); }, end: end,
 		felt: function (b) { S.feel = b.dataset.t; show(S.counted && (S.count === 5 || S.count === 10) ? 'five' : 'msg'); },
 		next: function () { show('next'); }, toten: function () { live(''); stop(); show('ten'); },
