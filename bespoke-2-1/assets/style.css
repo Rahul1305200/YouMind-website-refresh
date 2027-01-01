@@ -75,11 +75,11 @@ h2+.opt{margin-top:24px}
 .dark{position:absolute;inset:0;display:flex;flex-direction:column;padding:34px 26px 38px;background:radial-gradient(circle at 50% 38%,#1a6460,#041513 74%);color:#fff}
 .x{position:absolute;right:20px;top:24px;width:50px;height:50px;border-radius:50%;background:rgba(255,255,255,.12);font-size:25px;line-height:1;text-align:center}
 .mid{flex:1;display:flex;flex-direction:column;justify-content:center;text-align:center}.mid h2{font-weight:600;font-size:36px;line-height:1.15;letter-spacing:-.02em}.mid p{margin-top:14px;font-size:19px;color:#cdebe4}.mid small{display:block;margin-top:16px;font-size:15.5px;color:#a4cdc5}
-.dark .big{margin-top:0;background:var(--mint);color:#06201f}.dark .txt{color:#cdebe4}
+.mid p{text-wrap:balance}.dark .big{margin-top:0;padding:8px 20px;line-height:1.25;text-wrap:balance;background:var(--mint);color:#06201f}.dark .txt{color:#cdebe4}
 .orb{width:190px;height:190px;margin:0 auto;border-radius:50%;background:radial-gradient(#dcfff8,#46c9b2 60%,#1d7f74);box-shadow:0 0 0 24px rgba(90,210,190,.1),0 0 80px rgba(90,210,190,.4)}
 .pic{display:grid;place-items:center;height:250px}.body{width:220px;height:220px;border-radius:50%;background:rgba(0,0,0,.18)}.warm{transform-box:fill-box;transform-origin:center}
 .mid .cue{display:grid;align-items:end;min-height:70px;margin-top:22px;font-weight:500;font-size:27px;line-height:1.25;text-wrap:balance}.mid .under{min-height:26px;margin-top:8px;font-size:17px}.left{margin-top:10px;color:#a4cdc5}
-.is-mind .pic{height:60px}.is-mind .cue{align-items:center;min-height:150px;margin:0;font-size:40px;line-height:1.15;letter-spacing:-.02em}.is-new{animation:word 1.2s ease-out}@keyframes word{from{opacity:0}}.dots{display:flex;gap:8px}.dots i{width:12px;height:12px;border-radius:50%;background:rgba(255,255,255,.16)}.dots i.on{background:var(--mint)}
+.sq{width:210px;height:210px}.dark .todo{margin-top:22px;background:rgba(255,255,255,.1);color:#cdebe4!important}
 .lock{align-items:center;text-align:center;padding-top:96px}.lock .day{font-size:20px;color:#cdebe4}.lock .clock{font-weight:500;font-size:96px;line-height:1.05;letter-spacing:-.04em}
 .ntf{display:flex;align-items:center;gap:14px;width:100%;margin-top:72px;padding:18px;border-radius:26px;background:rgba(255,255,255,.16);animation:up .5s .3s both cubic-bezier(.2,.8,.2,1)}.ntf+.ntf{margin-top:12px}.ntf:hover{background:rgba(255,255,255,.24)}
 .ntf i{display:grid;place-items:center;flex:none;width:52px;height:52px;border-radius:15px;background:#fff}.ntf i img{width:38px;filter:brightness(0)}
@@ -95,6 +95,9 @@ h2+.opt{margin-top:24px}
 .notes{width:min(520px,calc(100% - 32px));max-height:88vh;margin:auto;padding:34px 34px 30px;border:0;border-radius:30px;color:#031728}.notes::backdrop{background:rgba(5,24,28,.5)}
 .notes h2{padding-right:50px;font-weight:500;font-size:26px;line-height:1.25;letter-spacing:-.015em}.notes h3{margin-top:22px;font-weight:500;color:var(--teal)}.notes ul{display:grid;gap:7px;margin-top:8px;padding-left:20px}.notes h3+p{margin-top:4px}
 .shut{position:absolute;right:20px;top:22px;width:46px;height:46px;border-radius:50%;background:#eef5f4;font-size:24px;line-height:1;text-align:center}
+/* The list: one row for each group of sounds */
+#pairs{width:min(600px,calc(100% - 24px));padding-bottom:18px}#pairs h2+p{margin-top:4px;color:#59646f}.pairs{margin:14px -12px 0}
+.pairs button{display:grid;grid-template-columns:22px 1fr 1fr;gap:14px;align-items:center;width:100%;min-height:42px;padding:6px 12px;border-radius:12px;line-height:1.25}.pairs svg{color:var(--teal)}.pairs b{font-weight:500}.pairs span{color:#46535e}.pairs button:hover{background:#eef9f7}
 @media(prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important}}
 
 /* On a real phone the screens fill the display: no phone inside a phone */
@@ -105,7 +108,8 @@ h2+.opt{margin-top:24px}
 	.words{display:contents}.count{display:none}
 	h1{grid-column:1;margin:0;font-size:20px;line-height:1.25;letter-spacing:-.01em}
 	.go{grid-column:2;grid-row:1;margin:0;gap:6px}.btn,.btn--main,.is-night .btn--main{min-width:0;min-height:44px;padding:6px 18px;font-size:16px}#prev{display:none}
-	.kinds{grid-column:1/-1;grid-row:3;gap:8px;margin:4px 0 0}.kinds button{flex:1;justify-content:center;min-height:46px;padding:6px 8px;gap:8px;font-size:16px}
+	.kinds{grid-column:1/-1;grid-row:3;gap:8px;margin:4px 0 0}.kinds button{flex:1 1 auto;white-space:nowrap;justify-content:center;min-height:46px;padding:6px 8px;gap:6px;font-size:16px}
+	#pairs{max-height:94vh;padding:22px 18px 10px}#pairs h2{font-size:22px}#pairs h2+p{padding-right:44px;font-size:16px}.pairs{margin:10px -8px 0}.pairs button{min-height:46px;padding:6px 8px;gap:10px;font-size:16px}
 	.path{grid-column:1/-1;grid-row:2;max-width:none;margin-top:4px}.foot{grid-column:1/-1;grid-row:3;margin:0}.link{min-height:44px}.foot{display:none}
 	.stage{flex:1;display:block;min-height:0}.stage::before{display:none}
 	.phone{zoom:1;width:100%;height:100%;border-radius:28px 28px 0 0;box-shadow:0 -6px 30px rgba(2,16,25,.12)}
@@ -113,9 +117,10 @@ h2+.opt{margin-top:24px}
 }
 /* Small phones: the practice stays on one screen */
 @media(min-width:821px) and (max-height:680px){.kinds:not([hidden])+.go{margin-top:22px}}
-@media(max-width:380px){.play{width:72px;height:72px}.ctl{gap:10px}.prac{padding:8px 10px 8px 8px;gap:9px}.kinds svg{display:none}.kinds button{min-height:44px;font-size:15px}}
+@media(max-width:430px){.kinds svg{display:none}}
+@media(max-width:380px){.play{width:72px;height:72px}.ctl{gap:10px}.prac{padding:8px 10px 8px 8px;gap:9px}.kinds{gap:6px}.kinds button{min-height:44px;font-size:15px}}
 @media(max-width:820px) and (max-height:700px){
 	.dark{padding:22px 22px 16px}.x{top:14px;right:14px}.pic{height:158px}.pic .orb{width:120px;height:120px}.body{width:150px;height:150px}
 	.mid h2{font-size:29px}.mid p{font-size:17px;margin-top:10px}.mid small{margin-top:10px}.mid .cue{min-height:56px;margin-top:8px;font-size:23px}.mid .under{margin-top:4px;font-size:16px}.left{margin-top:4px}
-	.is-mind .pic{height:36px}.mid.is-mind .cue{min-height:110px;margin:0;font-size:32px}
+	.sq{width:150px;height:150px}.dark .todo{margin-top:14px;padding:12px 16px}
 }
